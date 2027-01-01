@@ -1,0 +1,2804 @@
+# Notas de Warroid. L nombre, C comentario, B cabecera, D datos, F anchura
+D 0x4000 0x4012 cabecera "AB" e INIT en 4012h
+D 0x4170 0x4177 letrero_desconocido "??"
+D 0x42A2 0x42AA registros_del_video De R0 a R7
+D 0x47D5 0x47F5 lo_listo_que_es_en_cada_escena De 0 a 3, treinta y dos escenas
+D 0x4860 0x4870 cifras_que_abren_las_secretas 1111, 8888, 6666 y 0000
+D 0x4870 0x48D6 letreros_del_bonus El del azul y el del rojo
+D 0x48D6 0x4934 letreros_del_final HIGH SCORE y YOUR SCORE
+D 0x4934 0x4987 letreros_de_los_dos WINNER y LOSER, y restos de codigo
+D 0x49BB 0x49BE salto_a_la_interrupcion JP 49BEh
+D 0x49FE 0x4A01 salto_a_la_de_antes JP C12Ch
+D 0x4E75 0x4EDD posturas Trece: que dos sprites, donde, y el fusil
+D 0x4EDD 0x4F1D fusiles Dieciseis direcciones: cuanto se corre y que dibujo
+D 0x4F82 0x4F92 velocidad_del_disparo Ocho direcciones
+D 0x508B 0x509B sin_uso Dieciseis bytes que nadie lee
+D 0x528E 0x52AE empujones Dieciseis direcciones: lo que salta el que recibe
+D 0x5482 0x548A colores_de_los_destellos Ocho
+D 0x56FD 0x5706 de_palanca_a_bits Las nueve posiciones
+D 0x57C4 0x5805 curva_del_salto Lo que sube o baja en cada paso, y lo que empuja de lado
+D 0x5C01 0x5C0F empujon_de_la_cruz Segun por donde la toque
+D 0x5CE3 0x5CF1 ajustes_de_fabrica Los siete de cada uno
+D 0x5CF1 0x5CF6 saltos 16, 18, 20, 22 y 24
+D 0x5CF6 0x5CFB pasos De 3 a 7
+D 0x5CFB 0x5D01 rayos Lo que gasta y lo que quita
+D 0x5D01 0x5D04 patadas 5, 10 y 15
+D 0x5D04 0x5D3C cuerpos Por postura, el rectangulo que ocupa
+D 0x5D3C 0x5D69 bola_y_restos El de la bola, y un trozo repetido del programa
+D 0x5F8F 0x6037 notas El periodo de 84 notas
+D 0x6037 0x6398 musica_del_combate Y la del resultado, en 634Ah
+D 0x6398 0x6842 musica_de_la_portada
+D 0x6842 0x68FE efectos Diez: lo que importan, lo que duran y los registros
+D 0x69C3 0x69CC de_palanca_a_bits_2 Las nueve posiciones
+D 0x6CB8 0x6CE0 tabla_de_las_escenas Dieciseis y las cuatro secretas
+D 0x6CE0 0x6D0B montaje_de_los_especiales El rombo, la cruz y los del marco
+D 0x6D0B 0x6D35 textos_de_la_cinta LOADING y LOAD ERROR NEXT LOAD (Y/N)
+D 0x737D 0x7385 cuadro_de_color Ocho lineas
+D 0x7385 0x7389 escenas_de_la_demostracion La 1, la 4, la 3 y la 8
+D 0x7389 0x738F texto_SCENE
+D 0x738F 0x7395 texto_TAPE
+D 0x7395 0x739B teclas_de_la_cinta SHIFT, T, P, E y A, fila a fila
+D 0x73E7 0x7407 sitio_del_cursor Ocho lineas a cada lado
+D 0x75F2 0x767E montaje_del_marcador Ordenes: de donde, a donde y cuanto
+D 0x767E 0x76DD letreros_del_marcador
+D 0x76DD 0x7799 montaje_de_la_portada Las mismas ordenes
+D 0x7799 0x77B5 montaje_de_las_marcas El logotipo de ASCII y el nombre de Yellow Horn
+D 0x77B5 0x782A textos_de_la_portada HIGH SCORE, (C) 1984/1985 Y.TAKATA...
+D 0x782A 0x783D texto_1_MAN
+D 0x783D 0x7850 texto_2_MEN
+D 0x7850 0x785D texto_DEMO
+D 0x785D 0x7870 montaje_de_los_ajustes
+D 0x7870 0x7908 textos_de_los_ajustes SET PARAMETERS y SET BODY COLOR
+D 0x7908 0x7938 rotulo Las letras de WARROID, un bit por cuadro
+D 0x7938 0x7960 brillo_del_rotulo Los colores que lo recorren
+D 0x7960 0x7AE0 letras
+D 0x7AE0 0x7C48 caracteres_del_marco
+D 0x7C48 0x7D18 marcas ASCII y Yellow Horn
+D 0x7D18 0x7DED puntas_de_los_fusiles
+D 0x7DED 0x8484 robots_comprimidos Sus sprites
+D 0x8484 0x87EF sprites_comprimidos Los disparos, los destellos y los cursores
+D 0x87EF 0x8B32 escena_secreta_3 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x8B32 0x8C80 escena_secreta_4 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x8C80 0x8F74 escena_secreta_2 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x8F74 0x9296 escena_secreta_1 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x9296 0x9558 escena_16 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x9558 0x976C escena_15 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x976C 0x997E escena_14 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x997E 0x9C31 escena_13 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x9C31 0x9EFE escena_12 Sus opciones, su campo y sus caracteres, comprimidos
+D 0x9EFE 0xA1E6 escena_11 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xA1E6 0xA4A4 escena_10 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xA4A4 0xA988 escena_9 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xA988 0xABDF escena_8 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xABDF 0xADB2 escena_7 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xADB2 0xAFBA escena_6 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xAFBA 0xB2A1 escena_5 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xB2A1 0xB53C escena_4 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xB53C 0xB844 escena_3 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xB844 0xBABD escena_2 Sus opciones, su campo y sus caracteres, comprimidos
+D 0xBABD 0xC000 escena_1 Sus opciones, su campo y sus caracteres, comprimidos
+B 0x4012 ===== EL ARRANQUE Y LA PARTIDA =====
+L 0x4012 inicio
+C 0x4012 que ranuras hay puestas
+C 0x4015 la de este cartucho
+C 0x401C si esta ampliada
+C 0x4020 con su bit 7
+C 0x4021 no lo esta
+C 0x402A la subranura
+C 0x402C todo junto
+L 0x402D pon_la_segunda_mitad
+C 0x402D la pagina de 8000h
+C 0x402F en la misma ranura
+C 0x4032 la pila, debajo de las variables
+C 0x4036 sin ruido al pulsar
+C 0x4039 los registros del video
+C 0x403C los sprites
+C 0x403F la interrupcion
+C 0x4042 los ajustes de fabrica
+C 0x4045 uno solo
+C 0x4047 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x404A sin record
+C 0x404E el record
+C 0x4051 el record, lo que pasa de 50000
+C 0x4055 si las escenas vienen de la cinta
+C 0x4058 los dos, en su sitio
+C 0x405B los de arriba
+C 0x405E los caracteres
+L 0x4061 vuelta_del_programa
+C 0x4061 en la portada se juega solo
+C 0x4063 si es la demostracion
+C 0x4067 en que escena se empieza
+C 0x406A la portada
+C 0x406D los ajustes elegidos
+C 0x4071 si es la demostracion
+C 0x4074 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x4078 el azar
+C 0x407B la partida
+C 0x407E quien ha ganado
+C 0x4082 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x4085 y otra vez
+L 0x4088 parate_aqui nadie la llama
+C 0x4088 nadie la llama
+L 0x408B partida
+C 0x408B cero puntos a los dos
+C 0x408F los puntos del azul, de diez en diez
+C 0x4092 los puntos del azul, lo que pasa de 50000
+C 0x4095 los puntos del rojo, de diez en diez
+C 0x4098 los puntos del rojo, lo que pasa de 50000
+C 0x409B en que cifra acabo la energia del que gano cada escena
+C 0x409E en que cifra acabo la energia del que gano cada escena
+C 0x40A1 y ninguna cifra apuntada
+C 0x40A4 que no es ninguna
+C 0x40A6 15 bytes
+C 0x40A8 en que escena se empieza
+C 0x40AB la escena; con el bit 7, una de las secretas
+C 0x40AF el numero que se ve en el letrero
+C 0x40B2 el marcador
+C 0x40B5 el marcador, en medio
+C 0x40B7 el marcador: 0, gana el rojo; 6, gana el azul
+L 0x40BA escena_nueva
+C 0x40BA la escena; con el bit 7, una de las secretas
+C 0x40BD una secreta
+C 0x40C1 ??
+C 0x40C4 hl, donde y que
+L 0x40C9 escribe_su_numero
+C 0x40C9 el numero que se ve en el letrero
+C 0x40CF su sitio
+C 0x40D8 el numero de la escena, en la copia
+L 0x40E1 cual_es
+C 0x40E1 lo listo que es el ordenador
+C 0x40E4 la escena; con el bit 7, una de las secretas
+C 0x40E7 una secreta
+C 0x40EB que cuatro se han ganado
+C 0x40ED entre cuatro
+C 0x40F2 detras de las dieciseis
+L 0x40F7 de_las_dieciseis
+L 0x40F9 monta_la_escena
+C 0x40F9 la trae
+C 0x40FC y la mete por los lados
+C 0x40FF el rotulo, con su brillo
+C 0x4102 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x4105 con dos no hay ventaja
+C 0x4108 la escena; con el bit 7, una de las secretas
+C 0x410B la primera
+C 0x410E cada dieciseis escenas
+C 0x4112 el azul recupera uno
+C 0x4114 a, quien ha ganado
+L 0x4117 pelea
+C 0x4117 la musica
+C 0x411A hl, cual
+C 0x411D el combate
+C 0x4120 silencio
+C 0x4126 la pantalla entera, copiada
+C 0x4129 la parte de arriba, guardada
+C 0x4131 un momento
+C 0x4134 la energia, a puntos
+C 0x413A a, cuantas
+C 0x413E mueve el marcador
+C 0x4143 a, cuantas
+C 0x4149 la pantalla entera, copiada
+C 0x4152 la escena, fuera
+C 0x4155 cual viene
+C 0x4158 el marcador: 0, gana el rojo; 6, gana el azul
+C 0x415B ha ganado el rojo
+C 0x415C ha ganado el rojo
+C 0x415D si no llega a la otra punta
+C 0x4162 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x4167 ha ganado el azul: con dos, se acabo
+C 0x4168 con uno, se sigue desde ahi
+C 0x416A el marcador: 0, gana el rojo; 6, gana el azul
+B 0x4177 ===== EL COMBATE =====
+L 0x4177 combate
+C 0x4177 los dibujos de los robots
+C 0x417A lo que falta para mover a los que saltan
+C 0x417D a cuanto va cada cosa
+C 0x417F lo que falta para mover a los que andan
+C 0x4182 lo que falta para mover a los que andan
+C 0x4184 lo que falta para dibujarlos
+C 0x4187 lo que falta para dibujarlos
+C 0x4189 lo que falta para mover los disparos
+C 0x418C lo que falta para mover los disparos
+C 0x418E a cero
+C 0x4190 lo que le queda al efecto
+C 0x4193 ningun disparo
+C 0x4196 los dos, en su sitio
+C 0x4199 el azar
+C 0x41A0 la energia del azul
+C 0x41A7 la del rojo
+L 0x41AA vuelta_del_combate
+C 0x41AA lo que falta para mover a los que saltan
+C 0x41AD lo que falta para mover a los que saltan
+C 0x41B0 una de cada tres
+C 0x41B2 los que saltan o caen
+L 0x41B8 haz_tiempo
+C 0x41B8 para que dure lo mismo
+C 0x41BB hl, cuanto
+L 0x41BE mueve_a_los_dos
+C 0x41BE lo que falta para mover a los que andan
+C 0x41C1 lo que falta para mover a los que andan
+C 0x41C5 una de cada seis
+C 0x41C9 el azul
+C 0x41CE y el rojo
+C 0x41D1 si se dan una patada
+C 0x41D4 el azul: la columna
+C 0x41D8 el azul ha caido
+C 0x41DE lo que falta para acabar
+L 0x41E3 estalla_el_azul
+C 0x41E5 la musica, fuera
+C 0x41EA estalla
+C 0x41EF ya esta
+C 0x41F3 el rojo: como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x41F7 el rojo sigue en pie
+C 0x41F8 el rojo: lo que falta para acabar
+C 0x41FC o tambien ha caido
+L 0x41FF mira_el_rojo
+C 0x41FF el rojo: como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x4205 el rojo: lo que falta para acabar
+L 0x420A estalla_el_rojo
+C 0x420C la musica, fuera
+C 0x4211 estalla
+C 0x4216 ya esta
+C 0x421A como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x421E el azul sigue en pie
+C 0x421F lo que falta para acabar
+L 0x4226 siguen_los_dos
+L 0x4229 haz_tiempo_2
+C 0x4229 para que dure lo mismo
+C 0x422C hl, cuanto
+L 0x422F dibuja_a_los_dos
+C 0x422F lo que falta para dibujarlos
+C 0x4232 lo que falta para dibujarlos
+C 0x4235 una de cada seis
+C 0x4237 los sprites, conforme se preparan
+C 0x423A donde va el sprite siguiente
+C 0x423D a cero
+C 0x423F cuantos destellos van en este cuadro
+C 0x4245 sus sprites
+C 0x424A si dispara el azul
+C 0x424F si dispara el rojo
+C 0x4252 el efecto, un poco menos
+L 0x4258 haz_tiempo_3
+C 0x4258 para que dure lo mismo
+C 0x425B hl, cuanto
+C 0x425E lo que pisan
+C 0x4261 la pausa
+L 0x4264 mueve_los_disparos
+C 0x4264 lo que falta para mover los disparos
+C 0x4267 lo que falta para mover los disparos
+C 0x426A lo que falta para mover los disparos
+C 0x426C dos pasos
+C 0x426F el segundo
+L 0x4272 mira_los_golpes
+C 0x4272 si dan a alguien
+C 0x4275 si es la demostracion
+C 0x4278 es una partida
+C 0x4279 es una partida
+C 0x427C los cinco botones
+L 0x427E mira_los_botones
+C 0x427F con cualquiera se corta
+L 0x428C corta_la_demostracion
+L 0x428E registros_del_video_2
+L 0x4293 un_registro
+C 0x429C los ocho
+L 0x42AA haz_las_ordenes ix, una lista: que, a donde, cuanto y de donde
+C 0x42AA la orden, o su dato
+C 0x42B1 0FFh: se acabo
+C 0x42B3 cero: nada
+C 0x42B4 la orden, o su dato
+C 0x42B9 la orden, o su dato
+C 0x42BF las dos cifras de abajo
+C 0x42C1 un solo byte
+C 0x42C5 la orden, o su dato
+C 0x42CA a la RAM o al video
+C 0x42CF ix, una lista: que, a donde, cuanto y de donde
+L 0x42D2 un_byte_al_video
+C 0x42D5 ix, una lista: que, a donde, cuanto y de donde
+L 0x42D8 mira_que_es
+C 0x42D9 5 y 6, un cuadro de caracteres
+C 0x42DE la orden, o su dato
+C 0x42E3 la orden, o su dato
+C 0x42E8 lo que falta hasta la fila siguiente
+C 0x42EC la orden, o su dato
+C 0x42F1 iguales o seguidos
+C 0x42F8 ix, una lista: que, a donde, cuanto y de donde
+L 0x42FB caracteres_seguidos
+C 0x42FE ix, una lista: que, a donde, cuanto y de donde
+L 0x4301 trozo_entero
+C 0x4301 la orden, o su dato
+C 0x4306 la orden, o su dato
+C 0x430B 1, rellenar el video
+C 0x430E 2, copiarlo al video
+C 0x4311 la orden, o su dato
+C 0x4316 la orden, o su dato
+C 0x431B 4, copiarlo en la RAM
+C 0x431D ix, una lista: que, a donde, cuanto y de donde
+L 0x4320 rellena_el_video
+C 0x4322 la orden, o su dato
+C 0x4327 a, con que
+C 0x432A ix, una lista: que, a donde, cuanto y de donde
+L 0x432D copia_al_video
+C 0x432D la orden, o su dato
+C 0x4332 la orden, o su dato
+C 0x433A ix, una lista: que, a donde, cuanto y de donde
+L 0x433D cuadro_igual
+L 0x433E una_casilla_igual
+C 0x4344 la fila de abajo
+L 0x434A cuadro_seguido
+L 0x434B una_casilla_seguida
+C 0x434C el caracter siguiente
+C 0x4352 la fila de abajo
+B 0x4358 ===== CUENTAS Y ESPERAS =====
+L 0x4358 multiplica nadie la llama
+L 0x435D un_bit
+C 0x435D entre 2
+C 0x4363 si toca, se suma
+L 0x4364 el_bit_siguiente
+C 0x4364 DE por 2
+C 0x4369 quedan mas
+L 0x4370 divide b y c entre de
+C 0x4374 dos bits de una vez
+L 0x4378 un_bit_del_cociente
+C 0x4378 por 2
+C 0x437E cabe
+C 0x4383 no cabia
+L 0x4385 apunta_el_bit
+C 0x438D por 2
+C 0x4393 cabe
+C 0x4398 no cabia
+L 0x439A cociente
+L 0x439C sitio_de_un_punto nadie la llama
+C 0x439F su margen
+C 0x43A3 el punto
+C 0x43A7 la fila
+C 0x43A9 por treinta y dos
+C 0x43B0 la linea
+C 0x43B4 la columna
+C 0x43BE un solo punto
+L 0x43BF corre_el_punto
+L 0x43C6 espera hl, cuanto
+L 0x43C7 una_vuelta_de_espera
+C 0x43C9 aun queda
+L 0x43CE espera_larga a, cuantas
+C 0x43CE un cuarto de segundo
+C 0x43D1 hl, cuanto
+C 0x43D5 a, cuantas
+L 0x43D8 empieza_el_azar
+C 0x43DA por donde va el numero al azar
+C 0x43DD del contador de refresco
+C 0x43DF por donde va el numero al azar
+C 0x43E1 en el primer cuarto del cartucho
+L 0x43E6 al_azar_hasta c, hasta cuanto; nadie la llama
+C 0x43E8 sale en a
+C 0x43EE ocho bits
+L 0x43F0 reparte
+C 0x43F0 HL por 2
+C 0x43F7 lo que sobra
+L 0x43F8 siguiente_vuelta
+L 0x43FE al_azar sale en a
+C 0x4400 por donde va el numero al azar
+C 0x4403 del contador de refresco
+C 0x4405 salta un poco
+C 0x440C siempre dentro del cartucho
+C 0x440E desde 4000h
+C 0x4411 el byte que haya ahi
+C 0x4412 por donde va el numero al azar
+L 0x4418 mira_la_pausa
+C 0x441B STOP no esta apretada
+C 0x441E la musica, callada
+C 0x4420 si la musica no debe sonar
+C 0x4423 guarda los tres volumenes
+C 0x442F el ultimo
+C 0x4435 y los baja a cero
+C 0x4439 a, cual; e, que
+C 0x443E a, cual; e, que
+C 0x4443 a, cual; e, que
+L 0x4446 hasta_que_la_suelte
+L 0x444B en_pausa
+C 0x444B quien juega
+L 0x4455 hasta_que_la_suelte_2
+C 0x445C los volumenes, como estaban
+C 0x445D a, cual; e, que
+C 0x4462 a, cual; e, que
+C 0x4467 a, cual; e, que
+C 0x446C si la musica no debe sonar
+L 0x446F sin_pausa
+L 0x4472 tecla_STOP
+C 0x4474 a, cual
+L 0x447A cambia_quien_juega SELECT con 0, 1 o 2, en la pausa
+C 0x447D el azul: la columna
+C 0x4483 a, cual
+C 0x4486 SELECT
+C 0x448D a, cual
+C 0x4490 el 0, el 1 y el 2
+C 0x4492 ninguna
+C 0x4497 el 0: nadie
+C 0x449C como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x44A0 los dos, del ordenador
+L 0x44A7 mira_el_1
+C 0x44A7 el 1: una persona
+C 0x44AC como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x44B0 el rojo: como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x44B7 mira_el_2
+C 0x44B7 el 2: las dos
+C 0x44BC como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x44C0 el rojo: como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x44C4 ya_esta
+B 0x44C8 ===== ENTRE ESCENA Y ESCENA =====
+L 0x44C8 energia_a_puntos sale en a quien ha ganado
+C 0x44CE el letrero del azul
+C 0x44D1 el azul: la columna
+C 0x44D5 lo que falta para acabar
+C 0x44DD el del rojo
+C 0x44E0 el rojo: la columna
+C 0x44E4 lo que falta para acabar
+C 0x44E8 han caido los dos
+L 0x44EC cuenta_la_energia
+C 0x44EC como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x44F0 el ordenador no suma
+C 0x44F2 su energia
+C 0x44F6 hl, donde y que
+C 0x44F9 la escena; con el bit 7, una de las secretas
+C 0x44FC cincuenta puntos por cada una
+C 0x4503 en las secretas, cien
+L 0x4506 prepara_la_cuenta
+C 0x4506 cuanto vale cada punto de energia al ganar
+L 0x450E una_menos
+C 0x450F su energia
+C 0x4515 el sonido
+C 0x4518 hl, cual
+C 0x451F a, a quien; c, cuanto
+C 0x4522 cuanto vale cada punto de energia al ganar
+C 0x4526 a sus puntos
+C 0x4529 cuanto vale cada punto de energia al ganar
+C 0x452E con tres o cuatro cifras
+L 0x453E con_cuatro_cifras
+L 0x4545 espera_un_poco
+C 0x4547 una espera
+C 0x454A hl, cuanto
+L 0x4550 acaba_la_cuenta
+C 0x4552 su energia
+L 0x4555 apunta_quien_gana
+C 0x4555 quien ha ganado: 0, el azul; 1, el rojo; FFh, nadie
+L 0x455D mueve_el_marcador a, quien ha ganado
+C 0x4560 un regalo para el azul
+C 0x4564 nadie
+C 0x4568 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x456C con dos, no se mueve
+L 0x456F hacia_que_lado
+C 0x456F de azul a rojo
+C 0x4574 uno menos
+C 0x4579 cuantas personas juegan: 0, ninguna; 1 o 2
+L 0x457F hacia_el_azul
+C 0x457F de rojo a azul
+C 0x4584 uno mas
+L 0x4586 cual_cambia
+C 0x4586 el marcador: 0, gana el rojo; 6, gana el azul
+C 0x458A ya estaba en la punta
+C 0x458E el marcador: 0, gana el rojo; 6, gana el azul
+C 0x4599 cuatro parpadeos
+L 0x459B un_parpadeo
+C 0x459D el sonido
+C 0x45A0 hl, cual
+C 0x45A9 de un color
+C 0x45AC hl, cuanto
+C 0x45B5 y del otro
+C 0x45B8 hl, cuanto
+C 0x45C6 el marcador, en la copia
+C 0x45C9 y a la copia
+L 0x45CF marcador_listo
+L 0x45D3 pantalla_del_final
+C 0x45D5 fondo negro
+C 0x45DD los dibujos de los caracteres
+C 0x45E0 las letras, a los otros dos tercios
+C 0x45E9 los colores de los caracteres
+C 0x45F2 los dibujos de los caracteres
+C 0x45FE los dibujos de los caracteres
+C 0x460A los colores de los caracteres
+C 0x4616 los colores de los caracteres
+C 0x4622 el campo, casilla a casilla
+C 0x4625 el campo, casilla a casilla
+C 0x4628 el campo, vacio
+C 0x462B el campo, casilla a casilla
+C 0x462D 639 bytes
+C 0x462F HIGH-SCORE
+C 0x4632 hl, donde y que
+C 0x4635 la musica
+C 0x4638 hl, cual
+C 0x463B cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x463F con uno solo
+C 0x4642 el marcador: 0, gana el rojo; 6, gana el azul
+C 0x4645 ha ganado el rojo
+C 0x4646 gana el rojo
+C 0x4648 el campo, casilla a casilla
+C 0x464B un marco
+C 0x4650 de, donde
+C 0x4653 el campo, casilla a casilla
+C 0x4656 WINNER
+C 0x465A de, donde
+C 0x465D el campo, casilla a casilla
+C 0x4665 de, donde
+C 0x4668 el campo, casilla a casilla
+C 0x466B LOSER
+C 0x466F de, donde
+C 0x4672 el azul: la columna
+C 0x4676 el azul, arriba
+C 0x467A su linea
+C 0x467E el rojo, abajo
+C 0x4682 el rojo: su linea
+C 0x4686 y tumbado
+L 0x468E gana_el_rojo
+C 0x468E el campo, casilla a casilla
+C 0x4691 un marco
+C 0x4696 de, donde
+C 0x4699 el campo, casilla a casilla
+C 0x469C LOSER
+C 0x46A0 de, donde
+C 0x46A3 el campo, casilla a casilla
+C 0x46AB de, donde
+C 0x46AE el campo, casilla a casilla
+C 0x46B1 WINNER
+C 0x46B5 de, donde
+C 0x46B8 el azul: la columna
+C 0x46BC su columna
+C 0x46C0 su linea
+C 0x46C4 el azul, tumbado
+C 0x46C8 el rojo: su columna
+C 0x46CC el rojo: su linea
+L 0x46D2 dibuja_el_final
+L 0x46D5 final_de_uno
+C 0x46D5 YOUR-SCORE
+C 0x46D8 hl, donde y que
+C 0x46DE los puntos del azul, de diez en diez
+C 0x46E1 los puntos del azul, lo que pasa de 50000
+C 0x46E4 hl y a, cuantos; de, donde
+C 0x46E7 el azul: la columna
+C 0x46EB el azul, encima del letrero
+C 0x46EF su linea
+C 0x46F3 tumbado
+C 0x46F7 y el rojo, al lado
+C 0x46FB el rojo: su linea
+L 0x4701 pinta_el_final
+C 0x4702 los dos
+C 0x4708 el record
+C 0x470B el record, lo que pasa de 50000
+C 0x470E el record
+C 0x4711 los puntos del azul, de diez en diez
+C 0x4715 los puntos del azul, lo que pasa de 50000
+C 0x4719 los puntos del rojo, de diez en diez
+C 0x471C los puntos del rojo, lo que pasa de 50000
+C 0x471F cual de los dos tiene mas
+L 0x4728 compara_con_el_record
+C 0x4728 el record
+C 0x472B el record, lo que pasa de 50000
+C 0x472E sale en c quien tiene mas
+C 0x4733 no lo mejora
+C 0x4736 el record
+C 0x473B el record, lo que pasa de 50000
+L 0x473E espera_el_boton
+C 0x473E cualquier boton
+C 0x4743 las vueltas que ha dado la musica
+C 0x4746 o dos vueltas de la musica
+L 0x474D estalla_y_acaba
+C 0x474D silencio
+C 0x4751 estalla el que ha perdido
+C 0x4754 un momento
+C 0x4756 a, cuantas
+L 0x475A escribe_los_puntos hl y a, cuantos; de, donde
+C 0x475D entre 2
+C 0x475F mas de un millon
+C 0x4767 se queda en 999990
+C 0x476C todo nueves
+L 0x476E cifra_de_las_centenas
+C 0x4779 lo que pasa de 50000
+C 0x477C por 4
+C 0x477E por cinco
+C 0x477F hl, el numero; de, donde
+L 0x4783 compara_los_puntos sale en c quien tiene mas
+C 0x4785 lo que pasa de 50000
+C 0x478A el segundo
+C 0x478F empatan en lo alto
+L 0x4794 comparados
+L 0x4797 lo_listo_que_es_2
+C 0x4799 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x479C con dos no hay ordenador
+C 0x47A0 la escena; con el bit 7, una de las secretas
+C 0x47A6 las dieciseis primeras
+C 0x47AA las demas
+L 0x47AD apuntalo
+C 0x47B4 lo listo que es el ordenador, de 0 a 3
+C 0x47B7 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x47BD cada rayo suyo quita 10
+C 0x47BF la escena; con el bit 7, una de las secretas
+C 0x47C2 desde la 33
+C 0x47C6 quita 15
+C 0x47C8 desde la 49
+C 0x47CC quita 20
+L 0x47CE apunta_el_dano
+C 0x47CF el dano que recibe el azul
+L 0x47D2 no_cambia_nada
+L 0x47F5 escena_siguiente
+C 0x47F8 la escena; con el bit 7, una de las secretas
+C 0x47FC era una secreta: a la que tocaba
+C 0x4801 la de despues
+C 0x4802 son sesenta y cuatro
+C 0x4806 y luego se repiten las dieciseis ultimas
+L 0x4808 numero_del_letrero
+C 0x4809 el numero que se ve en el letrero
+C 0x480D del 99 se pasa al 0
+L 0x4812 guarda_el_numero
+C 0x4812 el numero que se ve en el letrero
+L 0x4816 apunta_la_cifra
+C 0x4816 la escena; con el bit 7, una de las secretas
+C 0x4819 la escena; con el bit 7, una de las secretas
+C 0x481C la que se acaba de jugar
+C 0x481D cual de las dieciseis
+C 0x4822 lo apuntado
+C 0x4825 contra lo que hace falta
+C 0x4828 el que toca
+C 0x482C quien ha ganado: 0, el azul; 1, el rojo; FFh, nadie
+C 0x482F la energia del azul
+C 0x4832 el azul
+C 0x4835 o la del rojo
+L 0x4838 ultima_cifra
+C 0x4838 la energia del rojo
+L 0x4839 quita_diez
+C 0x483D lo que sobra
+C 0x4841 la escena; con el bit 7, una de las secretas
+C 0x4844 cada cuatro escenas
+C 0x4848 las cuatro cifras
+L 0x484A mira_una_cifra
+C 0x484B es la que hace falta
+C 0x484E se gasta
+C 0x4854 la escena; con el bit 7, una de las secretas
+C 0x4857 las cuatro: una escena secreta
+C 0x4859 la escena; con el bit 7, una de las secretas
+L 0x485C cifra_apuntada
+B 0x4987 ===== LA INTERRUPCION Y LOS SPRITES =====
+L 0x4987 pon_la_interrupcion
+C 0x4988 el gancho
+C 0x498B guarda lo que hubiera
+C 0x4991 3 bytes
+C 0x4993 un salto a la nuestra
+C 0x4996 en el gancho
+C 0x499C 3 bytes
+C 0x499F si se esta usando el video
+C 0x49A2 si la musica no debe sonar
+C 0x49A5 los sprites, conforme se preparan
+C 0x49A8 por donde empieza esta vez
+C 0x49AB donde va el sprite siguiente
+C 0x49AE las tres voces, calladas
+C 0x49B0 el volumen de la voz A; con el bit 7, no toca
+C 0x49B3 el volumen de la voz B; con el bit 7, no toca
+C 0x49B6 el volumen de la voz C; con el bit 7, no toca
+L 0x49BE interrupcion
+C 0x49C8 lo guarda en los de repuesto
+C 0x49CD si la musica no debe sonar
+C 0x49D0 puede sonar
+C 0x49D1 la musica esta parada
+C 0x49D5 si la musica no debe sonar
+C 0x49D8 la musica
+C 0x49DC si la musica no debe sonar
+L 0x49DF sprites_de_la_interrupcion
+C 0x49DF si se esta usando el video
+C 0x49E2 nadie lo usa
+C 0x49E3 alguien usa el video
+C 0x49E6 si los sprites no deben mandarse
+C 0x49E9 se mandan
+C 0x49EA manda los sprites
+L 0x49EE sal_de_la_interrupcion
+C 0x49F1 todo como estaba
+C 0x49F3 y lo recupera
+C 0x49FC y vuelve a lo suyo
+L 0x4A01 dibuja_los_robots
+C 0x4A05 que la interrupcion no los mande
+C 0x4A07 si los sprites no deben mandarse
+C 0x4A0A el azul: la columna
+C 0x4A0E sus disparos
+C 0x4A12 los dos
+L 0x4A14 dibuja_un_robot
+C 0x4A15 a donde apunta; los bits 6 y 7, si anda
+C 0x4A18 el fusil, un poco mas arriba
+C 0x4A1A la direccion, en la mitad de arriba
+C 0x4A22 o mas abajo
+L 0x4A24 retroceso_del_fusil
+C 0x4A2D lo que falta para poder tirar otro
+C 0x4A30 acaba de disparar
+C 0x4A34 no se mueve
+L 0x4A36 corrido
+L 0x4A38 su_color
+C 0x4A39 el color de su fusil
+C 0x4A40 su columna
+C 0x4A43 su linea
+C 0x4A46 un margen
+C 0x4A49 sus dos colores
+C 0x4A4C si es una bola
+C 0x4A50 es un robot
+C 0x4A52 su postura
+C 0x4A56 a donde apunta; los bits 6 y 7, si anda
+C 0x4A59 una bola
+L 0x4A5F un_robot
+C 0x4A5F que postura tiene
+C 0x4A62 y se monta
+L 0x4A65 apunta_su_boca
+C 0x4A65 la columna de la boca del fusil
+C 0x4A68 la linea de la boca del fusil
+C 0x4A6B el dibujo de su disparo
+C 0x4A6F el otro robot
+C 0x4A72 la siguiente
+C 0x4A74 y su disparo
+C 0x4A7C si los sprites no deben mandarse
+L 0x4A84 elige_la_postura
+C 0x4A85 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x4A88 ha caido
+C 0x4A8D cae hacia atras
+C 0x4A8F a donde apunta; los bits 6 y 7, si anda
+C 0x4A95 cambia de signo
+L 0x4A97 cae_de_espaldas
+C 0x4A99 su columna
+C 0x4A9D su linea
+C 0x4AA0 que hay ahi
+C 0x4AA4 desde que caracter paran los disparos
+C 0x4AA8 una pared
+C 0x4AAC cambia de signo
+C 0x4AAE su columna
+C 0x4AB1 su columna
+L 0x4AB4 tumbado
+C 0x4AB5 la ultima
+L 0x4ABA mira_las_demas
+C 0x4ABA recibiendo un golpe
+C 0x4ABC lo que le queda de empujon
+C 0x4AC1 aun le dura
+C 0x4AC6 dando una patada
+C 0x4AC9 la acaba de dar
+C 0x4ACE cayendo de un salto
+C 0x4AD1 acaba de tocar el suelo
+C 0x4AD6 en el aire
+C 0x4AD8 el salto: FFh, en el suelo
+C 0x4ADF agachado
+C 0x4AE1 lo esta
+C 0x4AE6 a donde apunta; los bits 6 y 7, si anda
+C 0x4AE9 anda
+C 0x4AED a donde apunta; los bits 6 y 7, si anda
+C 0x4AF2 los bits altos, abajo
+C 0x4AF5 a donde apunta; los bits 6 y 7, si anda
+C 0x4AF8 hacia donde mira y hacia donde va
+C 0x4AFE de la 3 a la 6
+C 0x4B01 la cuenta de los pasos
+C 0x4B05 con un pie o con el otro
+L 0x4B0C de_pie
+C 0x4B0C a donde apunta; los bits 6 y 7, si anda
+C 0x4B11 apuntando a lo alto
+C 0x4B16 apuntando de frente
+C 0x4B18 de lado
+C 0x4B1C hacia abajo
+C 0x4B20 apuntando al suelo
+L 0x4B22 apunta_la_postura
+C 0x4B23 su postura
+C 0x4B28 el sitio que ocupa
+C 0x4B2B por 4
+C 0x4B32 donde empieza su cuerpo, a lo ancho
+C 0x4B37 donde empieza su cuerpo, a lo alto
+C 0x4B3C el ancho de su cuerpo
+C 0x4B41 el alto de su cuerpo
+L 0x4B48 manda_los_sprites nadie la llama
+C 0x4B48 los sprites de los disparos
+L 0x4B55 cambia_un_sprite nadie la llama
+C 0x4B59 por 4
+L 0x4B5F manda_ese_sprite
+C 0x4B60 un sprite, para mandarlo
+C 0x4B64 un sprite, para mandarlo
+C 0x4B68 cuatro bytes
+C 0x4B6B un sprite, para mandarlo
+L 0x4B74 manda_los_sprites_2 cada vez desde otro sitio, para que parpadeen y no falten
+C 0x4B74 por donde empieza esta vez
+C 0x4B77 dos mas alla
+C 0x4B7C donde va el sprite siguiente
+C 0x4B81 se ha pasado del final
+C 0x4B85 los sprites, conforme se preparan
+L 0x4B88 desde_el_principio
+C 0x4B88 por donde empieza esta vez
+C 0x4B8C donde va el sprite siguiente
+C 0x4B8F los sprites, conforme se preparan
+C 0x4B95 no hay ninguno
+C 0x4B96 o esta vacia
+C 0x4B9B los sprites, para mandarlos
+C 0x4BA2 los sprites, conforme se preparan
+C 0x4BA7 los sprites de los disparos
+C 0x4BAD primero, los disparos
+C 0x4BB4 por donde empieza esta vez
+C 0x4BB7 los sprites, conforme se preparan
+C 0x4BBD los sprites, para mandarlos
+C 0x4BCA los ocho sprites de los de arriba
+C 0x4BCD detras, los de arriba
+C 0x4BD0 32 bytes
+C 0x4BD3 y ahi se acaba
+L 0x4BE0 un_destello d y e, donde; b y c, de que colores
+C 0x4BE0 cuantos destellos van en este cuadro
+C 0x4BE4 dos por cuadro
+C 0x4BE7 cuantos destellos van en este cuadro
+C 0x4BEB que la interrupcion espere
+C 0x4BED si se esta usando el video
+C 0x4BF1 donde va el sprite siguiente
+C 0x4BF8 un dibujo
+C 0x4C01 y otro encima
+C 0x4C06 donde va el sprite siguiente
+C 0x4C09 los manda ya
+C 0x4C0E si se esta usando el video
+L 0x4C13 monta_un_robot a, la postura; b y c, colores; d y e, donde
+C 0x4C19 no hay mas
+C 0x4C20 por 8
+C 0x4C26 ocho bytes cada una
+C 0x4C2E el robot, montandose
+C 0x4C31 el dibujo de las piernas
+C 0x4C34 mirando al otro lado
+C 0x4C38 el dibujo de al lado
+L 0x4C39 las_piernas
+C 0x4C39 las trae
+C 0x4C3C el dibujo del cuerpo
+C 0x4C3F mirando al otro lado
+L 0x4C44 el_cuerpo
+C 0x4C44 lo trae
+C 0x4C47 donde va el fusil
+C 0x4C4B esta postura no lleva fusil
+C 0x4C4F a donde apunta
+C 0x4C52 las puntas
+C 0x4C5C donde se pinta el fusil
+C 0x4C60 a la izquierda
+C 0x4C66 o a la derecha
+L 0x4C68 arriba_o_abajo
+C 0x4C68 hacia abajo
+C 0x4C6C o hacia arriba
+C 0x4C71 seis lineas mas
+L 0x4C74 donde_va_el_fusil
+C 0x4C75 donde va el fusil
+C 0x4C7E ocho lineas
+L 0x4C80 una_linea_de_fusil
+C 0x4C81 encima del cuerpo
+L 0x4C88 manda_el_robot
+C 0x4C88 cual de los dos juegos de dibujos toca
+C 0x4C8C dos juegos, para no verlo a medias
+C 0x4C8E cual de los dos juegos de dibujos toca
+C 0x4C94 entre 2
+C 0x4C99 los dibujos de los sprites
+C 0x4C9E el robot, montandose
+C 0x4CA1 cuatro
+C 0x4CAA por 16
+C 0x4CAF donde va el sprite siguiente
+C 0x4CB4 un color
+C 0x4CB6 el color del sprite 1
+C 0x4CB9 el color del sprite 3
+C 0x4CBD y el otro
+C 0x4CC3 el color del sprite 2
+C 0x4CC6 el color del sprite 4
+C 0x4CC9 lo que se corren, a lo alto
+C 0x4CCD la linea del sprite 1
+C 0x4CD0 la linea del sprite 2
+C 0x4CD3 lo que se corren, a lo ancho
+C 0x4CDA al reves
+L 0x4CDE columna_de_las_piernas
+C 0x4CDF por la izquierda de la pantalla
+C 0x4CE3 treinta y dos puntos
+C 0x4CE5 el color del sprite 1
+C 0x4CE9 el color del sprite 2
+L 0x4CED linea_de_las_piernas
+C 0x4CED la columna del sprite 1
+C 0x4CF0 la columna del sprite 2
+C 0x4CF3 lo que se corre, a lo alto
+C 0x4CF7 la linea del sprite 3
+C 0x4CFA la linea del sprite 4
+C 0x4CFD lo que se corre, a lo ancho
+C 0x4D04 al reves
+L 0x4D08 columna_del_cuerpo
+C 0x4D09 por la izquierda de la pantalla
+C 0x4D0D treinta y dos puntos
+C 0x4D0F el color del sprite 3
+C 0x4D13 el color del sprite 4
+L 0x4D17 numero_de_los_dibujos
+C 0x4D17 la columna del sprite 3
+C 0x4D1A la columna del sprite 4
+C 0x4D1E el dibujo del sprite 2
+C 0x4D23 el dibujo del sprite 1
+C 0x4D28 el dibujo del sprite 4
+C 0x4D2D el dibujo del sprite 3
+C 0x4D30 donde va el fusil
+C 0x4D34 no lleva fusil
+C 0x4D37 su color
+C 0x4D3B el color del sprite 5
+C 0x4D3E por direcciones
+C 0x4D4C la columna del sprite 3
+C 0x4D4F la columna del sprite 5
+C 0x4D55 la linea del sprite 3
+C 0x4D58 donde va el fusil
+C 0x4D5B la linea del sprite 5
+C 0x4D61 el dibujo del sprite 5
+C 0x4D64 la linea del sprite 6
+C 0x4D6C la siguiente
+L 0x4D6E cuatro_sprites
+C 0x4D6E cuatro bytes cada uno
+C 0x4D71 la siguiente
+C 0x4D73 donde va el sprite siguiente
+L 0x4D77 robot_montado
+L 0x4D7E trae_dos_dibujos a, cuales
+C 0x4D81 entre 2
+C 0x4D85 entre 2
+C 0x4D8A un hueco grande de trabajo
+C 0x4D8E dos sprites
+C 0x4D91 64 bytes
+L 0x4D95 dibuja_los_de_arriba
+C 0x4D9A los dibujos de los robots
+C 0x4D9D los sprites, conforme se preparan
+C 0x4DA0 donde va el sprite siguiente
+C 0x4DA5 cual de los dos juegos de dibujos toca
+C 0x4DA8 el azul, a la izquierda
+C 0x4DAB mirando a la derecha
+C 0x4DAD los colores del azul
+C 0x4DB3 lo monta
+C 0x4DB6 el robot, montandose
+C 0x4DC2 el rojo, a la derecha
+C 0x4DC5 mirando a la izquierda
+C 0x4DC7 los colores del rojo
+C 0x4DCD lo monta
+C 0x4DD0 el robot, montandose
+C 0x4DDC los sprites, conforme se preparan
+C 0x4DDF los ocho sprites de los de arriba
+C 0x4DE2 32 bytes
+C 0x4DE5 32 bytes
+C 0x4DE7 los ocho sprites de los de arriba
+C 0x4DEA sus ocho sprites
+L 0x4DEC su_dibujo
+C 0x4DEC los ocho sprites de los de arriba
+C 0x4DED los fusiles, no
+C 0x4DF1 en otro sitio
+L 0x4DF3 el_siguiente
+C 0x4DF3 los ocho sprites de los de arriba
+C 0x4DF4 cuatro bytes por sprite
+L 0x4E00 dibuja_una_bola
+C 0x4E04 donde va el sprite siguiente
+C 0x4E0B el color del sprite 2
+C 0x4E15 el color del sprite 1
+C 0x4E1B la linea del sprite 1
+C 0x4E1E la linea del sprite 2
+C 0x4E24 la columna del sprite 1
+C 0x4E27 la columna del sprite 2
+C 0x4E2A su dibujo
+C 0x4E31 por 4
+C 0x4E33 el brillo, segun a donde mire
+C 0x4E35 el dibujo del sprite 1
+C 0x4E38 los demas, fuera
+C 0x4E3C la linea del sprite 4
+C 0x4E45 donde va el sprite siguiente
+C 0x4E53 lo que ocupa: mucho menos
+C 0x4E58 donde empieza su cuerpo, a lo ancho
+C 0x4E5D donde empieza su cuerpo, a lo alto
+C 0x4E62 el ancho de su cuerpo
+C 0x4E66 el alto de su cuerpo
+C 0x4E69 a donde apunta; los bits 6 y 7, si anda
+C 0x4E6C ocho direcciones
+C 0x4E6E por 4
+B 0x4F1D ===== LOS DISPAROS =====
+L 0x4F1D dispara a, quien; b, hacia donde; h y l, desde donde
+C 0x4F22 el disparo del azul
+C 0x4F29 el del rojo
+L 0x4F2D mira_si_puede
+C 0x4F2D lo guarda en los de repuesto
+C 0x4F2E hacia donde va; FFh, ninguno
+C 0x4F33 el suyo aun vuela
+C 0x4F36 lo que falta para poder tirar otro
+C 0x4F3A o acaba de tirar
+C 0x4F3E por encima de la pantalla
+C 0x4F43 su columna
+C 0x4F46 su linea
+C 0x4F49 la cuenta del color
+C 0x4F4D la fraccion a lo ancho
+C 0x4F51 la fraccion a lo alto
+C 0x4F55 hasta el siguiente
+C 0x4F5C hacia donde va; FFh, ninguno
+C 0x4F5F su dibujo
+C 0x4F62 lo que avanza, por direcciones
+C 0x4F65 por 2
+C 0x4F6F lo que avanza a lo ancho
+C 0x4F72 lo que avanza a lo alto
+C 0x4F75 el sonido
+C 0x4F78 hl, cual
+C 0x4F7B ha disparado
+L 0x4F7C acaba_el_disparo
+L 0x4F92 salta_en_pedazos h y l, desde donde
+C 0x4F9D dieciseis, uno por direccion
+C 0x4F9F los dieciseis trozos del que estalla
+L 0x4FA3 un_pedazo
+C 0x4FA4 su columna
+C 0x4FA7 su linea
+C 0x4FAA la fraccion a lo ancho
+C 0x4FAE la fraccion a lo alto
+C 0x4FB5 hacia donde va; FFh, ninguno
+C 0x4FBC por 2
+C 0x4FC0 0 veces
+C 0x4FC6 lo que avanza a lo ancho
+C 0x4FC9 lo que avanza a lo alto
+C 0x4FD1 la siguiente
+L 0x4FD9 mueve_los_dos_disparos
+C 0x4FD9 los dos
+C 0x4FDB el disparo del azul
+C 0x4FDF los sprites de los disparos
+L 0x4FE2 mueve_un_disparo
+C 0x4FE2 lo guarda en los de repuesto
+C 0x4FE3 lo que falta para poder tirar otro
+C 0x4FE9 lo que falta para poder tirar otro
+L 0x4FEC si_vuela
+C 0x4FEC hacia donde va; FFh, ninguno
+C 0x4FF1 no
+C 0x4FF6 la fraccion a lo ancho
+C 0x4FF9 lo que avanza a lo ancho
+C 0x4FFC la fraccion a lo ancho
+C 0x4FFF aun no cambia de punto
+C 0x5005 la fraccion a lo ancho
+C 0x5008 hacia donde va; FFh, ninguno
+C 0x500B hacia la derecha o hacia la izquierda
+L 0x5014 a_la_izquierda
+L 0x5017 a_lo_alto
+C 0x5017 la fraccion a lo alto
+C 0x501A lo que avanza a lo alto
+C 0x501D la fraccion a lo alto
+C 0x5020 aun no cambia de punto
+C 0x5025 la fraccion a lo alto
+C 0x5029 hacia donde va; FFh, ninguno
+C 0x502C un cuarto de vuelta
+C 0x5030 hacia arriba o hacia abajo
+L 0x5039 hacia_abajo
+L 0x503C pinta_el_disparo
+C 0x503C hacia donde va; FFh, ninguno
+C 0x5041 se ha salido
+C 0x5043 su linea
+C 0x5046 su margen
+C 0x504A su columna
+C 0x504F lo mismo
+C 0x5053 por la izquierda de la pantalla
+L 0x5057 su_color_2
+C 0x5059 su dibujo
+C 0x505E la cuenta del color
+C 0x5062 ocho colores que se turnan
+C 0x5064 la cuenta del color
+C 0x5068 los de los destellos
+L 0x5079 esconde_el_disparo
+C 0x5079 fuera de la pantalla
+L 0x5080 el_otro_disparo
+C 0x5080 dieciseis bytes cada uno
+C 0x5083 la siguiente
+C 0x5085 lo guarda en los de repuesto
+L 0x509B sube_un_punto
+C 0x509B su linea
+C 0x50A0 su linea
+C 0x50A4 se ha salido
+L 0x50A9 baja_un_punto
+C 0x50A9 su linea
+C 0x50AE el suelo
+C 0x50B0 su linea
+C 0x50B4 se ha salido
+L 0x50B9 un_punto_a_la_izquierda
+C 0x50B9 su columna
+C 0x50BE su columna
+C 0x50C2 se ha salido
+L 0x50C7 un_punto_a_la_derecha
+C 0x50C7 su columna
+C 0x50CC su columna
+C 0x50D0 se ha salido
+L 0x50D5 mueve_los_pedazos
+C 0x50D6 los dieciseis
+C 0x50D8 los dieciseis trozos del que estalla
+C 0x50DC donde va el sprite siguiente
+L 0x50DF mueve_un_pedazo
+C 0x50DF y lo recupera
+C 0x50E0 hacia donde va; FFh, ninguno
+C 0x50E5 se ha salido
+C 0x50EA la fraccion a lo ancho
+C 0x50ED lo que avanza a lo ancho
+C 0x50F0 la fraccion a lo ancho
+C 0x50F3 aun no cambia de punto
+C 0x50F9 la fraccion a lo ancho
+C 0x50FC hacia donde va; FFh, ninguno
+C 0x50FF hacia que lado
+L 0x5108 pedazo_a_la_izquierda
+L 0x510B pedazo_a_lo_alto
+C 0x510B la fraccion a lo alto
+C 0x510E lo que avanza a lo alto
+C 0x5111 la fraccion a lo alto
+C 0x5114 aun no cambia de punto
+C 0x5119 la fraccion a lo alto
+C 0x511D hacia donde va; FFh, ninguno
+C 0x5120 un cuarto de vuelta
+C 0x5124 hacia arriba o hacia abajo
+L 0x512D pedazo_hacia_abajo
+L 0x5130 pinta_el_pedazo
+C 0x5130 hacia donde va; FFh, ninguno
+C 0x5137 su linea
+C 0x513A su margen
+C 0x513E su columna
+C 0x5143 lo mismo
+C 0x5147 por la izquierda de la pantalla
+L 0x514B su_dibujo_2
+C 0x514E si era una bola, otra bola
+C 0x5150 si el que estalla es una bola
+C 0x5153 es un robot
+C 0x5156 si no, un trozo cualquiera
+C 0x5158 de los treinta y dos
+L 0x515B su_color_3
+C 0x515E la cuenta del color
+C 0x5162 ocho colores que se turnan
+C 0x5164 la cuenta del color
+L 0x5179 haz_tiempo_4
+C 0x517A para que dure lo mismo
+C 0x517D hl, cuanto
+L 0x5181 el_pedazo_siguiente
+C 0x5184 la siguiente
+C 0x5186 lo guarda en los de repuesto
+C 0x518B donde va el sprite siguiente
+C 0x518E los manda
+L 0x5193 sin_disparos
+C 0x5193 el disparo del azul
+C 0x5196 el disparo del azul
+C 0x5199 las dos fichas
+C 0x519C el disparo del azul
+C 0x519E 31 bytes
+L 0x51A1 mira_los_disparos
+C 0x51A4 el disparo del azul
+C 0x51A8 el del azul da al rojo
+C 0x51AC y luego, al reves
+L 0x51AE mira_un_disparo
+C 0x51AE hacia donde va; FFh, ninguno
+C 0x51B2 no vuela
+C 0x51B5 su columna
+C 0x51B8 su linea
+C 0x51BB la punta
+C 0x51BE que hay ahi
+C 0x51C1 desde que caracter paran los disparos
+C 0x51C5 desde ahi, paran los disparos
+C 0x51C6 no lo para nada
+C 0x51C9 desde que caracter se rompe con los disparos
+C 0x51CD desde ahi, se rompen
+C 0x51CE no se rompe
+C 0x51D5 entero
+C 0x51D9 hacia donde va; FFh, ninguno
+C 0x51DC segun por donde le haya dado
+C 0x51E1 por un lado
+C 0x51E6 por otro
+L 0x51EB rompelo
+C 0x51EE una de las tres mellas
+L 0x51F0 o_quitalo
+C 0x51F1 en la pantalla
+L 0x51F8 le_da_al_otro
+C 0x51F8 su columna
+C 0x51FB su cuerpo
+C 0x51FF su linea
+C 0x5202 donde empieza su cuerpo, a lo alto
+C 0x5205 lo mismo, a lo alto
+C 0x5208 su columna
+C 0x520F su linea
+C 0x5216 el ancho de su cuerpo
+C 0x5219 mas alla del ancho
+C 0x521C el alto de su cuerpo
+C 0x521F o del alto
+C 0x5222 hacia donde va; FFh, ninguno
+C 0x5225 hacia donde sale despedido
+C 0x5228 lo que le queda de empujon
+C 0x522B el salto: FFh, en el suelo
+C 0x5230 el otro
+C 0x5233 lo que le quita un rayo
+C 0x5236 le quita energia
+C 0x523B treinta puntos
+C 0x523E al que ha tirado
+L 0x5242 estalla_el_disparo
+C 0x5243 ya no vuela
+C 0x5247 blanco y rojo
+C 0x524A su columna
+C 0x5253 por la izquierda de la pantalla
+L 0x5259 pinta_el_destello
+C 0x525A su linea
+C 0x5260 un destello
+C 0x5265 el sonido
+C 0x5268 hl, cual
+L 0x526C el_otro
+C 0x526C el otro robot
+C 0x526F la siguiente
+C 0x5271 y el otro disparo
+L 0x527E empujon a, por donde le ha dado; sale en d y e
+C 0x5280 dieciseis direcciones
+C 0x5285 por 2
+L 0x52AE que_hay_ahi d y e, columna y linea; sale en hl
+C 0x52B0 las cuatro filas del marcador
+C 0x52B5 por 4
+C 0x52B7 entre ocho
+C 0x52C2 en la copia de la pantalla
+L 0x52C8 cinco_cifras hl, el numero; de, donde
+C 0x52C8 de diez mil en diez mil
+L 0x52CE cuatro_cifras
+C 0x52CE de mil en mil
+L 0x52D6 tres_cifras
+C 0x52D6 de cien en cien
+L 0x52DE dos_cifras
+C 0x52DE de diez en diez
+L 0x52E6 una_cifra
+L 0x52EC saca_una_cifra
+L 0x52EE resta
+L 0x52F5 escribe_la_cifra
+C 0x52F5 la primera es el 20h
+L 0x52FE suma_puntos a, a quien; bc, de diez en diez
+C 0x5306 los puntos del azul, de diez en diez
+C 0x530A el azul: 80h, lo lleva el ordenador; 4, ha caido
+C 0x5313 los puntos del rojo, de diez en diez
+C 0x5317 el rojo
+L 0x531A si_es_una_persona
+C 0x531A el rojo: 80h, lo lleva el ordenador; 4, ha caido
+C 0x531C el ordenador no suma
+C 0x531E los puntos, byte alto
+C 0x5321 los puntos, byte bajo
+C 0x5325 los puntos, byte alto
+C 0x5328 los puntos, byte bajo
+C 0x532B mas de 50000
+C 0x5333 los puntos, byte alto
+C 0x5336 los puntos, byte bajo
+C 0x5339 lo que pasa de 50000
+L 0x533C escribelos
+C 0x533C los puntos, byte alto
+C 0x533F los puntos, byte bajo
+C 0x5344 lo que pasa de 50000
+C 0x534A con las cincuenta mil que se llevan
+L 0x534C a_la_pantalla
+C 0x534C hl, el numero; de, donde
+L 0x534F sumados
+L 0x5355 quita_energia a, a quien; c, cuanto
+C 0x535E el azul: la columna
+C 0x5362 su energia
+C 0x5365 lo que le quede
+C 0x5368 nada: ha caido
+C 0x536D la cuenta de los pasos
+L 0x5370 escribe_la_del_azul
+C 0x5370 su energia
+L 0x537F energia_del_rojo
+C 0x537F el rojo: la columna
+C 0x5383 su energia
+C 0x5386 lo que le quede
+C 0x538A nada: ha caido
+C 0x538F la cuenta de los pasos
+L 0x5392 escribe_la_del_rojo
+C 0x5392 su energia
+L 0x539E energia_escrita
+C 0x53A3 quien, otra vez
+L 0x53A5 estalla a, quien
+C 0x53A9 los disparos, fuera
+C 0x53AB los sprites de los disparos
+C 0x53AE los sprites de los disparos
+C 0x53B1 los sprites, conforme se preparan
+C 0x53B4 donde va el sprite siguiente
+C 0x53B7 los dos robots
+C 0x53BB el azul: la columna
+C 0x53BE el rojo: la columna
+C 0x53C2 el rojo: la columna
+C 0x53CA el azul: la columna
+L 0x53CE estalla_ese
+C 0x53CE si es una bola
+C 0x53D1 si el que estalla es una bola
+C 0x53D5 el centro
+C 0x53DA donde va el sprite siguiente
+C 0x53DD sesenta y cuatro destellos
+L 0x53DF un_destello_al_azar
+C 0x53E4 a lo ancho
+C 0x53E9 ocho puntos a cada lado
+C 0x53EE por la izquierda de la pantalla
+C 0x53F2 con su marca
+L 0x53F6 a_lo_alto_2
+C 0x53F7 a lo alto
+C 0x5403 cuantos destellos van en este cuadro
+C 0x5406 donde va el sprite siguiente
+C 0x540A un azar de 0 a 21633
+C 0x540D un color
+C 0x5419 y otro
+C 0x5426 lo pinta
+C 0x5429 el sonido
+C 0x542C hl, cual
+C 0x542F una espera
+C 0x5432 hl, cuanto
+C 0x543A corta el sonido
+C 0x543D hl, cual
+C 0x5443 los pedazos
+C 0x5448 y el robot, fuera
+C 0x544C el otro sonido
+C 0x544F hl, cual
+C 0x5452 los sprites, conforme se preparan
+C 0x5455 donde va el sprite siguiente
+C 0x545B donde va el sprite siguiente
+L 0x545E mientras_vuelen
+C 0x545F donde va el sprite siguiente
+C 0x5465 los dieciseis
+C 0x546C los dieciseis trozos del que estalla
+L 0x546F cuenta_los_que_se_han_ido
+C 0x546F los dieciseis trozos del que estalla
+L 0x5475 otro_pedazo
+C 0x547A todos fuera
+L 0x548A cambia_una_casilla hl, cual; a, por que
+C 0x548D de la copia a la pantalla
+B 0x5497 ===== LOS ROBOTS =====
+L 0x5497 apunta_al_otro el fusil se mueve solo: siempre hacia el contrario
+C 0x5497 el azul: la columna
+C 0x549B el azul: la columna
+C 0x549F el rojo: la columna
+C 0x54A2 los dos
+L 0x54A4 apunta_uno
+C 0x54A7 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x54AB ha caido
+C 0x54B1 a que distancia, a lo ancho
+C 0x54B4 por el otro lado
+C 0x54B6 esta a la izquierda
+L 0x54B8 a_que_altura
+C 0x54BA a que distancia, a lo alto
+C 0x54BE por el otro lado
+L 0x54C0 cual_es_mayor
+C 0x54C6 entre 2
+C 0x54CA por 2
+C 0x54CB lo guarda en los de repuesto
+C 0x54CD mas ancho que alto
+C 0x54D5 mas alto que ancho
+L 0x54D7 en_que_octavo
+C 0x54D7 y lo recupera
+C 0x54D9 entre 2
+C 0x54DE por 2
+C 0x54DF y lo recupera
+C 0x54E5 uno entre el otro
+C 0x54EA y lo recupera
+C 0x54EE casi recto
+C 0x54F8 en diagonal
+L 0x5501 un_poco_mas_o_menos
+C 0x5501 hacia un lado
+C 0x5507 cambia de signo
+C 0x5509 o hacia el otro
+L 0x550D corrige_la_direccion
+C 0x550E justo hacia abajo
+C 0x5513 si es una bola
+C 0x551A las bolas no apuntan al suelo
+L 0x551B hacia_que_lado_mira
+C 0x551C por 2
+C 0x551D de un lado o de otro
+C 0x5523 a donde apunta; los bits 6 y 7, si anda
+C 0x5526 si esta encima, como estaba
+L 0x5529 guarda_la_direccion
+C 0x552A a donde apunta; los bits 6 y 7, si anda
+C 0x552D lo demas, igual
+C 0x5530 a donde apunta; los bits 6 y 7, si anda
+L 0x5533 apunta_el_otro
+C 0x5537 ya estan los dos
+C 0x5539 32 bytes
+L 0x5542 mueve_un_robot a, cual
+C 0x5544 el azul: la columna
+C 0x5548 el disparo del otro
+C 0x554F el rojo: la columna
+C 0x5553 lo mismo
+L 0x5557 quien_lo_lleva
+C 0x5557 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x555D como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x5561 la palanca
+L 0x5567 lo_lleva_el_ordenador
+C 0x5567 lo que se le ocurra
+L 0x556A que_quiere_hacer
+C 0x556A en cuatro bits
+C 0x556E si ha caido, nada
+C 0x5572 a donde apunta; los bits 6 y 7, si anda
+C 0x5576 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x557E mira_como_esta
+C 0x557E su columna
+C 0x5581 su linea
+C 0x5584 lo que le queda de empujon
+C 0x5588 sale despedido
+C 0x558A como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x558D acaba de caer o de dar una patada
+C 0x5591 lo que le queda
+C 0x5593 la patada
+C 0x5597 las dos cosas
+L 0x559E espera_a_que_se_recupere
+C 0x559E como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x55A2 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x55A8 anda
+C 0x55A8 a la derecha
+C 0x55AC a la izquierda
+C 0x55B0 a donde apunta; los bits 6 y 7, si anda
+C 0x55B3 ya andaba
+C 0x55B5 a la derecha
+L 0x55B9 a_la_derecha
+C 0x55BA lo que anda de un paso
+C 0x55BE anda
+C 0x55C2 a donde apunta; los bits 6 y 7, si anda
+C 0x55C6 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x55CD sigue_a_la_izquierda
+C 0x55CD a donde apunta; los bits 6 y 7, si anda
+C 0x55D2 iba hacia alli
+L 0x55D6 a_la_izquierda_2
+C 0x55D7 lo que anda de un paso
+C 0x55DB a donde apunta; los bits 6 y 7, si anda
+C 0x55DF y hacia ese lado
+C 0x55E3 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x55EA sale_despedido
+C 0x55EB lo que le empuja
+C 0x55F7 hacia un lado
+C 0x55FD o hacia el otro
+L 0x55FF un_paso_despedido
+C 0x55FF a donde apunta; los bits 6 y 7, si anda
+C 0x5605 a donde apunta; los bits 6 y 7, si anda
+C 0x5609 lo que le queda de empujon
+C 0x5611 lo que le queda de empujon
+C 0x5615 el salto: FFh, en el suelo
+C 0x561B ya no anda
+C 0x561F a donde apunta; los bits 6 y 7, si anda
+L 0x5623 salta
+C 0x5623 arriba
+C 0x5627 el salto: FFh, en el suelo
+C 0x562C ya esta en el aire
+C 0x562E lo que salta
+C 0x5631 el salto: FFh, en el suelo
+C 0x5634 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x563A se_agacha
+C 0x563A abajo
+C 0x563E el salto: FFh, en el suelo
+C 0x5646 andando no se agacha
+C 0x564A agachado
+C 0x564E lo que le queda de empujon
+C 0x5654 a donde apunta; los bits 6 y 7, si anda
+C 0x5658 a donde apunta; los bits 6 y 7, si anda
+L 0x565F corta_el_salto
+C 0x5663 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x5669 empieza a caer
+L 0x566D mira_las_paredes
+C 0x566D a donde apunta; los bits 6 y 7, si anda
+C 0x5675 por encima de la pantalla no hay
+C 0x567A donde empieza su cuerpo, a lo alto
+C 0x567F donde empieza su cuerpo, a lo ancho
+C 0x5682 a donde apunta; los bits 6 y 7, si anda
+C 0x5688 el ancho de su cuerpo
+L 0x568B mira_esa_columna
+C 0x568C que hay ahi
+C 0x5693 desde que caracter paran los disparos
+C 0x5697 a la altura de la cabeza
+C 0x569C la de debajo
+C 0x56A1 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x56A5 una bola pasa por debajo
+C 0x56A7 si es una bola
+C 0x56AA si es una bola
+C 0x56AF la del pecho
+C 0x56B4 lo que le queda de empujon
+C 0x56B7 lo que le queda de empujon
+C 0x56BC como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x56C2 mira_los_pies
+C 0x56C2 la de los pies
+L 0x56C7 mira_los_bordes
+C 0x56C8 el borde de la izquierda
+C 0x56CA y el de la derecha
+C 0x56D0 su columna
+L 0x56D6 no_puede_pasar
+C 0x56D6 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x56DC se aparta un punto
+C 0x56DF a donde apunta; los bits 6 y 7, si anda
+C 0x56E6 hacia el otro lado
+C 0x56E9 su columna
+L 0x56EC se_para
+C 0x56EC a donde apunta; los bits 6 y 7, si anda
+C 0x56F0 a donde apunta; los bits 6 y 7, si anda
+L 0x56F4 cuenta_el_paso
+C 0x56F4 la cuenta de los pasos
+C 0x56F7 y vuelve a apuntar
+L 0x5706 mueve_a_los_que_saltan
+C 0x5709 los dos
+C 0x570B el azul: la columna
+L 0x570F mueve_a_uno
+C 0x570F el salto: FFh, en el suelo
+C 0x5712 esta en el suelo
+C 0x5716 tiene algo debajo
+C 0x571C no: empieza a caer
+L 0x5723 un_paso_del_salto
+C 0x5723 lo que se mueve
+C 0x5732 al caer, hacia abajo
+L 0x5734 mueve_su_linea
+C 0x5734 su linea
+C 0x5737 su linea
+C 0x573A el salto: FFh, en el suelo
+C 0x573E esta cayendo
+C 0x5740 por encima de la pantalla
+C 0x5744 su linea
+C 0x5748 empieza a caer
+L 0x574E mira_el_techo
+C 0x574E donde empieza su cuerpo, a lo alto
+C 0x5752 su columna
+C 0x5755 donde empieza su cuerpo, a lo ancho
+C 0x5759 que hay ahi
+C 0x575C desde que caracter paran los disparos
+C 0x5760 una pared
+C 0x5768 el ancho de su cuerpo
+C 0x576C y al otro lado
+C 0x576F desde que caracter paran los disparos
+L 0x5776 da_en_el_techo
+C 0x5776 el salto: FFh, en el suelo
+L 0x577C mira_el_suelo
+C 0x577C hay donde caer
+C 0x5781 su linea
+C 0x5786 justo encima
+C 0x578A su linea
+C 0x578D en el suelo
+C 0x5791 a donde apunta; los bits 6 y 7, si anda
+C 0x5795 a donde apunta; los bits 6 y 7, si anda
+C 0x5799 se encoge un momento
+C 0x579D como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+L 0x57A3 el_paso_siguiente
+C 0x57AB cae cada vez mas deprisa
+L 0x57AF ya_no_corre_mas
+L 0x57B4 guarda_el_paso
+C 0x57B4 el salto: FFh, en el suelo
+L 0x57B7 mueve_al_otro
+C 0x57B7 32 bytes cada uno
+C 0x57BA la siguiente
+L 0x5805 pon_a_los_dos
+C 0x5805 el azul: la columna
+C 0x5809 lo que diga la escena
+C 0x580D la columna del azul
+C 0x5810 su columna
+C 0x5813 la linea del azul
+C 0x5816 su linea
+C 0x5819 a donde apunta; los bits 6 y 7, si anda
+C 0x581D el salto: FFh, en el suelo
+C 0x5821 la cuenta de los pasos
+C 0x5825 lo que le queda de empujon
+C 0x5829 su energia
+C 0x582C su energia
+C 0x582F aguanta un rato al caer
+C 0x5833 el color del fusil del azul
+C 0x5836 si se cambian los colores
+C 0x5839 si se cambian los colores
+C 0x583E el color de la escena, del reves
+L 0x5842 colores_del_azul
+C 0x5842 el color de su fusil
+C 0x5845 lo lleva el ordenador
+C 0x5849 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x584C no juega nadie
+C 0x584F o una persona
+L 0x5853 y_el_rojo
+C 0x5853 la columna del rojo
+C 0x5856 el rojo: su columna
+C 0x5859 la linea del rojo
+C 0x585C el rojo: su linea
+C 0x585F el rojo: a donde apunta; los bits 6 y 7, si anda
+C 0x5863 el rojo: el salto: FFh, en el suelo
+C 0x5867 el rojo: la cuenta de los pasos
+C 0x586B el rojo: lo que le queda de empujon
+C 0x586F su energia
+C 0x5872 el rojo: su energia
+C 0x5875 el rojo: lo que falta para acabar
+C 0x5879 el color del fusil del rojo
+C 0x587C si se cambian sus colores
+C 0x587F si se cambian sus colores
+C 0x5884 el color de la escena, del reves
+L 0x5888 colores_del_rojo
+C 0x5888 el rojo: el color de su fusil
+C 0x588B lo lleva el ordenador
+C 0x588F cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x5892 hacen falta dos personas
+C 0x5896 o la segunda
+L 0x589A puestos
+L 0x589B mira_si_dispara a, quien
+C 0x58A2 el azul: la columna
+C 0x58A6 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x58AC el ordenador, siempre que pueda
+L 0x58AE boton_del_azul
+C 0x58B0 la barra
+C 0x58B6 el primer boton
+C 0x58BD y el segundo
+L 0x58C6 mira_el_boton_del_rojo
+C 0x58C6 el rojo: la columna
+C 0x58CA como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x58D0 el ordenador, siempre que pueda
+L 0x58D2 boton_del_rojo
+C 0x58D4 el de su palanca
+C 0x58DA y el segundo
+L 0x58E3 aprieta
+C 0x58E3 su energia
+C 0x58E6 no le llega la energia
+C 0x58EB el color de su fusil
+C 0x58EE tiene el fusil sin color
+C 0x58F2 la columna de la boca del fusil
+C 0x58F8 la linea de la boca del fusil
+C 0x58FB la punta
+C 0x58FE el dibujo de su disparo
+C 0x5901 lo que gasta al disparar
+C 0x5907 un rayo mediano
+C 0x590C o uno gordo
+L 0x590E sale_el_rayo
+C 0x590E a donde apunta; los bits 6 y 7, si anda
+C 0x5915 si puede
+C 0x591B lo que gasta al disparar
+C 0x591E le cuesta energia
+C 0x5921 lo que le queda de empujon
+C 0x5925 ya salia despedido
+C 0x5927 a donde apunta; los bits 6 y 7, si anda
+C 0x592E el fusil le echa atras
+C 0x5930 hacia un lado o hacia el otro
+C 0x5934 lo mismo
+L 0x5936 retroceso
+C 0x5937 el salto: FFh, en el suelo
+C 0x593D en el aire, mas
+L 0x593F apunta_el_retroceso
+C 0x593F lo que le queda de empujon
+L 0x5942 no_dispara
+L 0x5946 hay_suelo con acarreo, no
+C 0x5949 su linea
+C 0x594C el de abajo del todo
+C 0x5950 por encima de la pantalla
+C 0x5957 su columna
+C 0x595A donde empieza su cuerpo, a lo ancho
+C 0x595E que hay ahi
+C 0x5963 desde que caracter es suelo
+C 0x5967 desde ahi, es suelo
+C 0x596B con ese pie
+L 0x596D el_otro_pie
+C 0x596E el ancho de su cuerpo
+C 0x5972 que hay ahi
+C 0x5975 desde que caracter es suelo
+C 0x5979 desde ahi, es suelo
+L 0x597D cuantos_pies
+C 0x5981 los dos
+C 0x5985 con uno solo, resbala
+C 0x598A hacia el otro lado
+L 0x598C resbala
+C 0x598C su columna
+C 0x598F sin salirse de la pantalla
+C 0x5991 por la derecha
+C 0x5997 su columna
+L 0x599D no_hay_suelo
+L 0x599E hay_donde_pisar
+L 0x59A3 lee_la_palanca a, de quien
+C 0x59A7 las flechas
+C 0x59AD o la primera palanca
+C 0x59AF que es la del azul
+L 0x59B5 palanca_del_rojo
+C 0x59B7 la segunda
+L 0x59BA palanca_leida
+B 0x59BC ===== EL ORDENADOR =====
+L 0x59BC piensa sale en a que palanca mueve
+C 0x59BD lo listo que es el ordenador, de 0 a 3
+C 0x59C0 de los torpes
+C 0x59C1 una de cada ocho veces
+C 0x59C7 el torpe: nada, casi siempre
+C 0x59CE o cualquier cosa
+C 0x59D1 en una de las ocho direcciones
+L 0x59D8 el_segundo
+C 0x59DD una de cada ocho, al azar
+C 0x59E4 una de cada cuatro
+C 0x59EC agacharse
+L 0x59F1 cualquier_cosa
+C 0x59F1 sale en a
+L 0x59FB el_tercero
+C 0x5A00 una de cada ocho, hacia el otro
+C 0x5A07 una de cada cuatro
+C 0x5A0F agacharse
+L 0x5A14 hacia_el_otro
+C 0x5A14 sale en a
+C 0x5A17 una de cada dieciseis, saltar
+C 0x5A1D a donde apunta; los bits 6 y 7, si anda
+C 0x5A20 hacia donde apunta el fusil
+C 0x5A22 en ocho direcciones
+L 0x5A28 el_mas_listo
+C 0x5A28 lo que falta para poder tirar otro
+C 0x5A2B el otro acaba de disparar
+C 0x5A2F no
+C 0x5A32 una de cada cuatro, saltar
+C 0x5A38 y si no, agacharse
+L 0x5A3D sin_peligro
+C 0x5A3F una de cada ocho, hacia el otro
+C 0x5A46 sale en a
+C 0x5A49 una de cada dieciseis, saltar
+C 0x5A4F a donde apunta; los bits 6 y 7, si anda
+C 0x5A52 hacia donde apunta el fusil
+L 0x5A5A nada
+L 0x5A5C decidido
+B 0x5A5F ===== LAS PATADAS Y LO QUE SE PISA =====
+L 0x5A5F mira_las_patadas
+C 0x5A62 el azul: la columna
+C 0x5A65 el rojo: la columna
+C 0x5A6C a que distancia, a lo alto
+C 0x5A6F uno esta mas abajo
+C 0x5A71 cambia de signo
+L 0x5A73 a_lo_ancho
+C 0x5A77 a que distancia, a lo ancho
+C 0x5A7B cambia de signo
+L 0x5A7D estan_cerca
+C 0x5A7E a mas de 16 puntos, no
+C 0x5A83 a menos de 4, tampoco
+C 0x5A8A ni a distinta altura
+C 0x5A8F el azul: a donde apunta, y si anda
+C 0x5A92 el azul anda
+C 0x5A96 los bits altos, abajo
+C 0x5A98 hacia el rojo
+C 0x5A9C es el que pega
+L 0x5A9E anda_el_rojo
+C 0x5A9E el rojo: a donde apunta, y si anda
+C 0x5AA1 el rojo anda
+C 0x5AA5 los bits altos, abajo
+C 0x5AA8 hacia el azul
+C 0x5AAC es el que pega
+L 0x5AAE quien_pega
+C 0x5AB3 los dos a la vez
+C 0x5AB8 a suertes
+L 0x5ABE prepara_la_patada
+C 0x5ABE el azul: la columna
+C 0x5AC1 el rojo: la columna
+L 0x5ACD pega
+C 0x5AD3 deja de andar
+C 0x5AD7 su ultimo byte: como va
+C 0x5ADB y da la patada
+C 0x5ADF hacia un lado
+C 0x5AE1 por 2
+C 0x5AE4 o hacia el otro
+L 0x5AE6 recibe_la_patada
+C 0x5AE7 sale despedido
+C 0x5AEA lo que le queda de empujon
+C 0x5AED el salto: FFh, en el suelo
+C 0x5AF1 lo que le quita una patada
+C 0x5AF4 y pierde energia
+C 0x5AF9 cien puntos
+C 0x5AFC al que la ha dado
+C 0x5AFF el sonido
+C 0x5B02 hl, cual
+L 0x5B05 no_hay_patada
+L 0x5B09 mira_lo_que_tocan
+C 0x5B0E el azul: la columna
+C 0x5B12 los dos
+L 0x5B14 mira_lo_que_toca_uno
+C 0x5B15 su linea
+C 0x5B18 donde empieza su cuerpo, a lo alto
+C 0x5B1C su columna
+C 0x5B1F donde empieza su cuerpo, a lo ancho
+C 0x5B23 desde la esquina de su cuerpo
+C 0x5B26 el caracter del rombo, que da energia
+C 0x5B2A el caracter de la cruz, que la quita
+C 0x5B2E el alto de un robot
+C 0x5B30 mas una casilla
+C 0x5B32 tres filas
+C 0x5B34 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x5B38 ha caido
+C 0x5B3A si es una bola
+C 0x5B3D si es una bola
+C 0x5B42 el de una bola
+C 0x5B48 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x5B4E agachado, algo menos
+L 0x5B4F una_fila
+L 0x5B50 una_casilla
+C 0x5B50 lo guarda en los de repuesto
+C 0x5B52 la cruz
+C 0x5B55 el rombo
+C 0x5B5A y lo recupera
+C 0x5B5B dieciseis puntos de ancho
+C 0x5B66 la fila de abajo
+C 0x5B68 un renglon de la pantalla
+L 0x5B70 toca_la_cruz
+C 0x5B73 desaparece
+C 0x5B76 donde esta en la pantalla
+C 0x5B80 por 8
+C 0x5B87 por la izquierda
+L 0x5B8D salta_la_cruz
+C 0x5B91 entre 2
+C 0x5B93 entre 2
+C 0x5B94 entre 2
+C 0x5B96 entre 2
+C 0x5B9A un destello
+C 0x5BA1 por donde la ha tocado
+C 0x5BA4 el que toca
+C 0x5BA6 sale despedido
+C 0x5BA9 lo que le queda de empujon
+C 0x5BAC el salto: FFh, en el suelo
+C 0x5BB4 cincuenta menos
+C 0x5BB6 de energia
+C 0x5BB9 el sonido
+C 0x5BBC hl, cual
+L 0x5BC2 toca_el_rombo
+C 0x5BC2 como esta: 80h, lo lleva el ordenador; 8, agachado; 4, ha caido
+C 0x5BC7 ya habia caido
+C 0x5BCA desaparece
+C 0x5BCE su energia
+C 0x5BD1 cincuenta mas
+C 0x5BD5 sin pasar de 250
+L 0x5BD9 a_tope
+L 0x5BDB mas_energia
+C 0x5BDB su energia
+C 0x5BE5 la escribe
+C 0x5BE8 el sonido
+C 0x5BEB hl, cual
+L 0x5BF0 sigue_mirando
+L 0x5BF1 el_robot_siguiente
+C 0x5BF1 32 bytes
+L 0x5C0F ajustes_de_fabrica_2
+C 0x5C0F el azul: la columna
+C 0x5C12 el azul: la linea
+C 0x5C15 las dos fichas, a cero
+C 0x5C18 el azul: la columna
+C 0x5C1A 63 bytes
+C 0x5C1F los ajustes del azul: salto, paso, rayo, patada y tres colores
+C 0x5C22 siete ajustes cada uno
+C 0x5C25 14 bytes
+L 0x5C28 aplica_los_ajustes
+C 0x5C2D el azul: la columna
+C 0x5C31 los ajustes del azul: salto, paso, rayo, patada y tres colores
+C 0x5C35 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x5C38 no juega nadie
+C 0x5C3B en la demostracion, los de fabrica
+L 0x5C3F los_del_azul
+C 0x5C41 el salto
+C 0x5C44 lo que salta
+C 0x5C47 el que toca
+C 0x5C49 lo que salta
+C 0x5C4C el paso
+C 0x5C4F lo que anda
+C 0x5C52 el que toca
+C 0x5C54 lo que anda de un paso
+C 0x5C57 el rayo
+C 0x5C5A por 2
+C 0x5C5C lo que gasta
+C 0x5C5F el que toca
+C 0x5C62 lo que gasta al disparar
+C 0x5C66 y lo que le quita al rojo
+C 0x5C69 la patada
+C 0x5C6C la patada
+C 0x5C6F el que toca
+C 0x5C71 el rojo: lo que le quita una patada
+C 0x5C74 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x5C77 con una persona
+C 0x5C7A el rojo lleva los de fabrica
+L 0x5C7E los_del_rojo
+C 0x5C80 el salto del rojo
+C 0x5C83 lo que salta
+C 0x5C86 el que toca
+C 0x5C88 el rojo: lo que salta
+C 0x5C8B el paso del rojo
+C 0x5C8E lo que anda
+C 0x5C91 el que toca
+C 0x5C93 el rojo: lo que anda de un paso
+C 0x5C96 el rayo del rojo
+C 0x5C99 por 2
+C 0x5C9B lo que gasta
+C 0x5C9E el que toca
+C 0x5CA1 el rojo: lo que gasta al disparar
+C 0x5CA5 y lo que le quita al azul
+C 0x5CA8 la patada del rojo
+C 0x5CAB la patada
+C 0x5CAE el que toca
+C 0x5CB0 lo que le quita una patada
+C 0x5CB3 los colores, los elegidos
+C 0x5CB7 el color de la otra
+C 0x5CBA los bits altos, abajo
+C 0x5CBE el color de una parte
+C 0x5CC1 sus dos colores
+C 0x5CC4 el color del fusil
+C 0x5CC7 el color de su fusil
+C 0x5CCA el color de la otra del rojo
+C 0x5CCD los bits altos, abajo
+C 0x5CD1 el color de una parte del rojo
+C 0x5CD4 el rojo: sus dos colores
+C 0x5CD7 el color del fusil del rojo
+C 0x5CDA el rojo: el color de su fusil
+B 0x5D69 ===== EL SONIDO =====
+L 0x5D69 efecto hl, cual
+C 0x5D6B lo que le queda al efecto
+C 0x5D6E no suena ninguno
+C 0x5D6F no suena otro
+C 0x5D71 cuanto importa el efecto
+C 0x5D74 importa mas el que suena
+L 0x5D77 empieza_el_efecto
+C 0x5D79 cuanto importa el efecto
+C 0x5D7E lo que le queda al efecto
+L 0x5D81 un_registro_del_efecto
+C 0x5D85 se acabo
+C 0x5D89 el mezclador se junta con la musica
+C 0x5D8D que voces suenan
+C 0x5D92 sin tocar los mandos
+C 0x5D97 que voces suenan
+L 0x5D9D manda_ese_registro
+C 0x5D9D a, cual; e, que
+L 0x5DA3 efecto_puesto
+L 0x5DA6 acaba_el_efecto
+C 0x5DA6 lo que le queda al efecto
+C 0x5DAC lo que le queda al efecto
+L 0x5DB0 empieza_la_musica hl, cual
+C 0x5DB6 la velocidad de la musica
+C 0x5DBB la forma del volumen
+C 0x5DBF la forma del volumen
+C 0x5DC1 a, cual; e, que
+C 0x5DC6 lo que dura, la parte baja
+C 0x5DC8 a, cual; e, que
+C 0x5DCD y la alta
+C 0x5DCF a, cual; e, que
+C 0x5DD2 todas cerradas
+C 0x5DDA la voz A suena
+L 0x5DDC voz_B
+C 0x5DDC lo guarda en los de repuesto
+C 0x5DDE el volumen de la voz A; con el bit 7, no toca
+C 0x5DE5 por donde va la voz A
+C 0x5DE9 y lo recupera
+C 0x5DF0 suena
+L 0x5DF2 voz_C
+C 0x5DF2 y lo recupera
+C 0x5DF4 el volumen de la voz B; con el bit 7, no toca
+C 0x5DFB por donde va la voz B
+C 0x5DFF y lo recupera
+C 0x5E06 suena
+L 0x5E08 abre_las_voces
+C 0x5E08 y lo recupera
+C 0x5E0A el volumen de la voz C; con el bit 7, no toca
+C 0x5E11 por donde va la voz C
+C 0x5E15 y lo recupera
+C 0x5E1B que voces suenan
+C 0x5E20 a, cual; e, que
+C 0x5E23 que las tres empiecen ya
+C 0x5E25 lo que falta para el paso siguiente
+C 0x5E28 lo que le queda a la nota de A
+C 0x5E2B lo que le queda a la nota de B
+C 0x5E2E lo que le queda a la nota de C
+C 0x5E32 las vueltas que ha dado la musica
+L 0x5E3A sigue_la_musica
+C 0x5E3D lo que falta para el paso siguiente
+C 0x5E40 lo que falta para el paso siguiente
+C 0x5E41 aun no toca
+C 0x5E44 la velocidad de la musica
+C 0x5E4C el volumen de la voz A; con el bit 7, no toca
+C 0x5E51 la voz A no suena
+C 0x5E53 lo que le queda a la nota de A
+C 0x5E56 lo que le queda a la nota de A
+C 0x5E59 por donde va la voz A
+C 0x5E5C y lo recupera
+L 0x5E5D lee_la_voz_A
+C 0x5E5F vuelve a otro sitio
+C 0x5E66 las vueltas que ha dado la musica
+C 0x5E69 las vueltas que ha dado la musica
+L 0x5E6E nota_de_la_A
+C 0x5E71 y lo recupera
+C 0x5E72 cero: silencio
+C 0x5E73 y lo recupera
+L 0x5E74 toca_la_A
+C 0x5E74 a, cual; sale en e y d
+C 0x5E77 el tono
+C 0x5E79 a, cual; e, que
+C 0x5E7D su parte alta
+C 0x5E7F a, cual; e, que
+C 0x5E84 a, en potencias de dos
+C 0x5E87 lo que le queda a la nota de A
+C 0x5E8A y lo recupera
+C 0x5E8F y el volumen
+C 0x5E91 a, cual; e, que
+C 0x5E94 por donde va la voz A
+L 0x5E97 voz_B_2
+C 0x5E97 el volumen de la voz B; con el bit 7, no toca
+C 0x5E9C no suena
+C 0x5E9E lo que le queda a la nota de B
+C 0x5EA1 lo que le queda a la nota de B
+C 0x5EA4 por donde va la voz B
+C 0x5EA7 y lo recupera
+L 0x5EA8 lee_la_voz_B
+C 0x5EAA vuelve a otro sitio
+L 0x5EB5 nota_de_la_B
+C 0x5EB8 y lo recupera
+C 0x5EB9 cero: silencio
+C 0x5EBA y lo recupera
+L 0x5EBB toca_la_B
+C 0x5EBB a, cual; sale en e y d
+C 0x5EBE el tono
+C 0x5EC0 a, cual; e, que
+C 0x5EC4 su parte alta
+C 0x5EC6 a, cual; e, que
+C 0x5ECB a, en potencias de dos
+C 0x5ECE lo que le queda a la nota de B
+C 0x5ED1 y lo recupera
+C 0x5ED9 y el volumen
+C 0x5EDB a, cual; e, que
+C 0x5EDE por donde va la voz B
+L 0x5EE1 voz_C_2
+C 0x5EE1 el volumen de la voz C; con el bit 7, no toca
+C 0x5EE6 no suena
+C 0x5EE8 lo que le queda a la nota de C
+C 0x5EEB lo que le queda a la nota de C
+C 0x5EEE por donde va la voz C
+C 0x5EF1 y lo recupera
+L 0x5EF2 lee_la_voz_C
+C 0x5EF4 vuelve a otro sitio
+L 0x5EFF nota_de_la_C
+C 0x5F02 y lo recupera
+C 0x5F03 cero: silencio
+C 0x5F04 y lo recupera
+L 0x5F05 toca_la_C
+C 0x5F05 a, cual; sale en e y d
+C 0x5F08 el tono
+C 0x5F0A a, cual; e, que
+C 0x5F0E su parte alta
+C 0x5F10 a, cual; e, que
+C 0x5F15 a, en potencias de dos
+C 0x5F18 lo que le queda a la nota de C
+C 0x5F1B y lo recupera
+C 0x5F23 y el volumen
+C 0x5F25 a, cual; e, que
+C 0x5F28 por donde va la voz C
+L 0x5F2B vuelve_a_empezar_el_volumen
+C 0x5F2E alguna lo lleva
+C 0x5F32 la forma del volumen
+C 0x5F38 a, cual; e, que
+L 0x5F3B acaba_la_musica
+L 0x5F3F periodo_de_la_nota a, cual; sale en e y d
+C 0x5F44 por 2
+C 0x5F45 84 notas
+L 0x5F4E lo_que_dura a, en potencias de dos
+C 0x5F51 lo que dura
+L 0x5F56 dobla
+C 0x5F56 por 2
+C 0x5F59 con puntillo
+C 0x5F5F la mitad mas
+L 0x5F60 duracion_lista
+L 0x5F62 silencio
+C 0x5F67 a, cual; e, que
+C 0x5F6C a, cual; e, que
+C 0x5F71 a, cual; e, que
+C 0x5F74 que voces suenan
+C 0x5F77 las tres voces, cerradas
+C 0x5F79 que voces suenan
+C 0x5F7F a, cual; e, que
+C 0x5F82 FFh: si
+C 0x5F84 el volumen de la voz A; con el bit 7, no toca
+C 0x5F87 el volumen de la voz B; con el bit 7, no toca
+C 0x5F8A el volumen de la voz C; con el bit 7, no toca
+B 0x68FE ===== LA BIOS Y EL VIDEO =====
+L 0x68FE registro_del_video
+L 0x6901 palanca a, cual
+L 0x6904 boton a, cual
+L 0x6907 hay_tecla
+L 0x690A espera_una_tecla
+L 0x690D lee_el_estado
+L 0x6910 fila_del_teclado a, cual
+L 0x6913 abre_la_cinta
+L 0x6916 un_byte_de_la_cinta
+L 0x6919 cierra_la_cinta
+L 0x691C abre_la_cinta_para_grabar
+L 0x691F graba_un_byte
+L 0x6922 acaba_de_grabar
+L 0x6925 motor_de_la_cinta
+L 0x6928 del_video_a_la_RAM
+C 0x6929 FFh: si
+C 0x692B si se esta usando el video
+C 0x6932 si se esta usando el video
+L 0x6936 lee_el_video
+C 0x6937 FFh: si
+C 0x6939 si se esta usando el video
+C 0x6941 si se esta usando el video
+L 0x6946 escribe_el_video
+C 0x6948 FFh: si
+C 0x694A si se esta usando el video
+C 0x6952 si se esta usando el video
+L 0x6956 apunta_al_video
+C 0x6957 FFh: si
+C 0x6959 si se esta usando el video
+L 0x695F de_la_RAM_al_video
+C 0x6962 de 256 en 256
+C 0x6963 lo guarda en los de repuesto
+C 0x696A el puerto
+C 0x696E y lo recupera
+L 0x6974 manda_un_byte
+C 0x6974 de la memoria a la pantalla
+C 0x697D si se esta usando el video
+L 0x6982 rellena_el_video_2 a, con que
+C 0x6987 de 256 en 256
+C 0x698C el puerto
+L 0x6995 repite_el_byte
+C 0x69A0 si se esta usando el video
+L 0x69A6 lee_un_registro_del_sonido
+C 0x69A6 que registro del sonido
+C 0x69A8 le da tiempo al chip de video
+C 0x69AA lo lee
+L 0x69AD escribe_un_registro_del_sonido a, cual; e, que
+C 0x69AD que registro del sonido
+C 0x69B0 su valor
+L 0x69B3 palanca_en_bits nadie la llama
+C 0x69B6 a, cual
+L 0x69CC caracteres_de_fabrica
+C 0x69CC los dibujos de los caracteres
+C 0x69CF los dibujos de los caracteres
+C 0x69D5 los dibujos de los caracteres
+C 0x69D7 2047 bytes
+C 0x69D9 los siete especiales
+C 0x69DC los dibujos de los siete caracteres especiales
+C 0x69DF nueve por ocho
+C 0x69E2 72 bytes
+C 0x69E4 los colores de los caracteres
+C 0x69E7 los colores de los caracteres
+C 0x69ED los colores de los caracteres
+C 0x69EF 2047 bytes
+C 0x69F1 y sus colores
+C 0x69F4 los colores de los siete caracteres especiales
+C 0x69FA 72 bytes
+C 0x69FC unos ceros
+C 0x69FF unos ceros
+C 0x6A05 unos ceros
+C 0x6A07 15 bytes
+C 0x6A09 la escena, casilla a casilla
+C 0x6A0C la escena, casilla a casilla
+C 0x6A0F la escena, casilla a casilla
+C 0x6A14 640 bytes
+C 0x6A16 los colores del marco
+C 0x6A19 los colores del marco
+C 0x6A1F los colores del marco
+C 0x6A21 11 bytes
+C 0x6A23 los colores del marco
+C 0x6A26 verde oscuro
+C 0x6A28 a cero
+C 0x6A2A el color de fondo
+C 0x6A33 el primer caracter de la escena
+C 0x6A36 de que caracter en adelante es cada cosa
+C 0x6A38 el caracter del rombo, que da energia
+C 0x6A3B el rombo
+C 0x6A3D el caracter de la cruz, que la quita
+C 0x6A40 la cruz
+C 0x6A42 desde que caracter es suelo
+C 0x6A45 el suelo
+C 0x6A47 desde que caracter paran los disparos
+C 0x6A4A lo que para los disparos
+C 0x6A4C desde que caracter se rompe con los disparos
+C 0x6A4F lo que se rompe
+C 0x6A51 donde empiezan los dos, y su energia
+C 0x6A55 el azul, a la izquierda
+C 0x6A61 con 200 de energia
+C 0x6A65 el rojo, a la derecha
+C 0x6A71 con lo mismo
+C 0x6A75 los sprites de los disparos
+L 0x6A82 escribe_ahi de, donde
+L 0x6A88 escribe_un_letrero hl, donde y que
+L 0x6A8C otro_sitio
+L 0x6A90 mira_el_sitio
+C 0x6A92 FFFFh: se acabo
+L 0x6A95 una_letra
+C 0x6A97 otro sitio
+C 0x6A9B salta unas cuantas
+L 0x6AAB pon_la_letra
+L 0x6AB1 a_la_pantalla_2
+C 0x6AB2 la pantalla entera, copiada
+C 0x6AB8 entera, desde la copia
+B 0x6AC2 ===== TRAER LA ESCENA =====
+L 0x6AC2 aplica_la_escena
+C 0x6AC5 donde salen los dos
+C 0x6AC8 donde empiezan los dos, y su energia
+C 0x6ACB donde salen los dos
+C 0x6ACE 16 bytes
+C 0x6AD0 si la escena trae sus propios caracteres
+C 0x6AD3 usa los del cartucho
+C 0x6AD4 usa los del cartucho
+C 0x6AD6 que caracter hace de cada cosa
+C 0x6AD9 que caracter hace de cada cosa
+C 0x6ADA el primer caracter de la escena
+C 0x6ADF el caracter del rombo, que da energia
+C 0x6AE4 el caracter de la cruz, que la quita
+C 0x6AE9 desde que caracter es suelo
+C 0x6AEE desde que caracter paran los disparos
+C 0x6AF3 desde que caracter se rompe con los disparos
+C 0x6AF8 el color de fondo
+C 0x6AFB el borde
+L 0x6B03 trae_el_campo
+C 0x6B03 la escena recien traida
+C 0x6B06 la escena, casilla a casilla
+C 0x6B09 veinte filas
+C 0x6B0C 640 bytes
+C 0x6B0E si la escena trae sus propios caracteres
+C 0x6B11 usa los del cartucho
+C 0x6B12 no trae caracteres
+C 0x6B15 los caracteres de la escena
+C 0x6B18 el primer caracter de la escena
+C 0x6B1E por 8
+C 0x6B21 los dibujos de los caracteres
+C 0x6B25 cuantos son
+C 0x6B2A por 2
+C 0x6B2E por 2
+C 0x6B32 por 2
+C 0x6B43 2048 bytes
+L 0x6B45 escena_aplicada
+L 0x6B49 escena_de_la_cinta sale en a si ha ido bien
+C 0x6B51 busca el tono
+C 0x6B54 no hay
+C 0x6B57 un hueco grande de trabajo
+C 0x6B5A la cabecera
+C 0x6B5E la cuenta, para comprobar
+L 0x6B60 un_byte_de_la_cabecera
+C 0x6B60 de la cinta
+C 0x6B67 a la suma
+C 0x6B6C lo que queda
+C 0x6B6F lo que ocupa la escena de la cinta
+C 0x6B77 donde salen los dos
+L 0x6B7A un_byte_de_la_escena
+C 0x6B7A de la cinta
+C 0x6B80 a la suma
+C 0x6B85 cada 256, la suma
+C 0x6B8A tiene que cuadrar
+L 0x6B8D quedan_mas
+C 0x6B93 y otra al final
+C 0x6B96 cuadra
+L 0x6B99 falla_la_cinta
+C 0x6B99 un ruido
+C 0x6B9C hl, cual
+C 0x6B9F ha ido mal
+L 0x6BA1 para_la_cinta
+C 0x6BA4 el motor, parado
+L 0x6BAE un_byte_de_la_cinta_2
+C 0x6BB1 con acarreo, si falla
+L 0x6BB8 trae_una_escena a, cual
+C 0x6BBD son veinte
+C 0x6BC1 si no, la primera
+L 0x6BC2 de_donde
+C 0x6BC3 las secretas, siempre del cartucho
+C 0x6BC7 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x6BCA no juega nadie
+C 0x6BCB tambien en la demostracion
+C 0x6BCD si las escenas vienen de la cinta
+C 0x6BD0 si las escenas vienen de la cinta
+C 0x6BD1 si las escenas vienen de la cinta
+L 0x6BD4 de_la_cinta
+C 0x6BD4 LOADING
+C 0x6BE6 borra lo de abajo
+C 0x6BE8 a, con que
+C 0x6BEB la trae
+C 0x6BEF ha ido bien
+C 0x6BF1 LOAD ERROR
+C 0x6BFD NEXT LOAD (Y/N)
+L 0x6C09 si_o_no
+C 0x6C0B a, cual
+C 0x6C0E la Y: otra vez
+C 0x6C14 a, cual
+C 0x6C17 la N
+C 0x6C1B deja de usar la cinta
+C 0x6C1C si las escenas vienen de la cinta
+L 0x6C1F del_cartucho
+C 0x6C21 por 2
+C 0x6C25 donde esta cada una
+C 0x6C28 el que toca
+C 0x6C30 un hueco grande de trabajo
+C 0x6C33 lo que ocupa, byte alto
+C 0x6C36 lo que ocupa, byte bajo
+C 0x6C3B donde salen los dos
+C 0x6C3E la descomprime
+L 0x6C41 ponla
+C 0x6C41 los caracteres de fabrica
+C 0x6C44 y los suyos
+C 0x6C47 el rombo, la cruz y el marco
+C 0x6C4B al video
+C 0x6C4E la escena, casilla a casilla
+C 0x6C51 el campo, casilla a casilla
+C 0x6C57 640 bytes
+C 0x6C5A de la primera vuelta no cambia
+C 0x6C5E la escena; con el bit 7, una de las secretas
+C 0x6C61 de la segunda vuelta
+C 0x6C65 el caracter de la cruz, que la quita
+C 0x6C68 una cruz mas, al azar
+C 0x6C6B el caracter del rombo, que da energia
+C 0x6C6E y un rombo
+L 0x6C71 traida
+L 0x6C77 pon_una_cosa_al_azar a, cual
+L 0x6C78 busca_un_sitio
+C 0x6C78 una columna
+C 0x6C7B lejos de los bordes
+C 0x6C84 y una linea
+C 0x6C8A donde empiezan los dos, y su energia
+C 0x6C8D lejos del azul
+L 0x6C93 lejos_del_azul
+C 0x6C96 cambia de signo
+C 0x6C98 a menos de 48 puntos, no
+L 0x6C9C lejos_del_rojo
+C 0x6C9C la columna donde empieza el rojo
+C 0x6CA3 por la izquierda
+L 0x6CA5 mide_con_el_rojo
+C 0x6CA8 cambia de signo
+C 0x6CAA a menos de 48 puntos, no
+L 0x6CAE esta_vacio
+C 0x6CAE d y e, columna y linea; sale en hl
+C 0x6CB3 no
+L 0x6D35 descomprime hl, lo que ocupa abierto, lo que ocupa cerrado y el resto
+C 0x6D3E mas de 128 bytes
+C 0x6D41 por 2
+C 0x6D42 cuantas tiradas caben
+C 0x6D4A lo que ocupa cerrado
+C 0x6D4E sin contar la cabecera
+C 0x6D54 lo sube al final, para no pisarse
+C 0x6D5A el final
+C 0x6D60 de atras adelante
+L 0x6D65 una_tirada
+C 0x6D68 una repeticion
+L 0x6D6D tal_cual
+C 0x6D6D lo guarda en los de repuesto
+C 0x6D73 y lo recupera
+L 0x6D7A repetido
+C 0x6D7A cuantas veces
+C 0x6D7D y lo recupera
+C 0x6D81 y lo recupera
+L 0x6D82 repitelo
+C 0x6D82 y lo recupera
+C 0x6D85 y lo recupera
+L 0x6D89 quedan_tiradas
+C 0x6D8E queda algo
+L 0x6D95 descomprimido
+L 0x6D99 sprites_sueltos
+C 0x6D99 sprites comprimidos
+C 0x6D9C un hueco grande de trabajo
+C 0x6DA5 un hueco grande de trabajo
+C 0x6DA8 hl, lo que ocupa abierto, lo que ocupa cerrado y el resto
+C 0x6DAB un hueco grande de trabajo
+C 0x6DB1 cuarenta y cinco
+L 0x6DB8 dibujos_de_los_robots
+C 0x6DBB un hueco grande de trabajo
+C 0x6DC2 1440 bytes
+C 0x6DC4 un hueco grande de trabajo
+C 0x6DC7 hl, lo que ocupa abierto, lo que ocupa cerrado y el resto
+B 0x6DCB ===== EL ROTULO Y EL MARCADOR =====
+L 0x6DCB agranda al doble, a lo ancho y a lo alto
+C 0x6DD4 la ultima letra de la fila
+C 0x6DD5 ocho bytes por letra
+L 0x6DD9 una_linea_de_letras
+L 0x6DDE una_letra_2
+C 0x6DDF al doble de ancho
+C 0x6DE2 la letra, arriba a la izquierda
+C 0x6DE5 arriba a la derecha
+C 0x6DE8 abajo a la izquierda
+C 0x6DEB abajo a la derecha
+C 0x6DF2 la siguiente
+C 0x6DF4 la siguiente
+C 0x6E06 cada cuatro
+C 0x6E0B la siguiente
+C 0x6E0D la siguiente
+C 0x6E12 la siguiente
+C 0x6E15 media fila
+L 0x6E1D agrandado
+L 0x6E23 dobla_los_puntos
+C 0x6E26 ocho puntos
+L 0x6E28 un_punto
+C 0x6E28 DE por 4
+C 0x6E30 los bits altos, abajo
+C 0x6E33 dos en vez de uno
+L 0x6E37 otro_punto
+L 0x6E3C pinta_el_brillo
+C 0x6E47 cuantas letras
+C 0x6E4B ocho bytes por letra
+L 0x6E4F una_columna_de_brillo
+C 0x6E57 la letra de al lado
+L 0x6E5A una_casilla_de_brillo
+C 0x6E5B la letra de al lado
+C 0x6E68 cada cuantas lineas cambia
+L 0x6E69 otra_linea_de_brillo
+C 0x6E6F ocho lineas
+L 0x6E77 brillo_pintado
+L 0x6E7D pinta_el_marcador
+C 0x6E7F la pantalla, apagada
+C 0x6E84 los dos de arriba
+C 0x6E87 sin disparos
+C 0x6E89 los sprites de los disparos
+C 0x6E8C los sprites de los disparos
+C 0x6E8F el color de fondo
+C 0x6E9A el marco
+C 0x6E9E ix, una lista: que, a donde, cuanto y de donde
+C 0x6EA1 las letras de WARROID
+C 0x6EA7 un hueco grande de trabajo
+C 0x6EAB al doble
+C 0x6EAE un hueco grande de trabajo
+C 0x6EBA los letreros
+C 0x6EBD hl, donde y que
+C 0x6EC1 si los sprites no deben mandarse
+C 0x6EC6 la pantalla, encendida
+L 0x6ECC brillo_de_entrada
+C 0x6ECC el sonido
+C 0x6ECF hl, cual
+L 0x6ED4 una_pasada_de_brillo
+L 0x6ED5 quita_24
+C 0x6ED9 lo que sobra
+C 0x6EDE los colores
+C 0x6EE2 la siguiente
+C 0x6EE4 un hueco grande de trabajo
+C 0x6EED en las letras
+C 0x6EF9 una espera
+C 0x6EFC hl, cuanto
+C 0x6F01 treinta y cinco pasos
+C 0x6F05 corta el sonido
+C 0x6F08 hl, cual
+B 0x6F0C ===== LA PORTADA =====
+L 0x6F0C portada
+C 0x6F0C los ocho sprites de los de arriba
+C 0x6F10 los de arriba, fuera
+C 0x6F12 los ocho sprites de los de arriba
+C 0x6F15 FFh: si
+C 0x6F17 si los sprites no deben mandarse
+C 0x6F1A la musica
+C 0x6F1D hl, cual
+L 0x6F20 monta_la_portada
+C 0x6F20 las vueltas que ha dado la musica
+C 0x6F23 las vueltas que ha dado la musica
+C 0x6F27 la pantalla, apagada
+C 0x6F2E fondo negro
+C 0x6F36 un hueco grande de trabajo
+C 0x6F3C 48 bytes
+C 0x6F3E un hueco grande de trabajo
+C 0x6F41 que caracter hace de cada cosa
+C 0x6F48 las letras, al doble
+C 0x6F4B que caracter hace de cada cosa
+C 0x6F4E la escena recien traida
+C 0x6F55 y otra vez al doble
+C 0x6F58 lo demas
+C 0x6F5C ix, una lista: que, a donde, cuanto y de donde
+C 0x6F61 la pantalla, encendida
+C 0x6F66 un momento
+C 0x6F68 a, cuantas
+C 0x6F6B la marca de ASCII
+C 0x6F6E ix, una lista: que, a donde, cuanto y de donde
+C 0x6F73 a, cuantas
+C 0x6F76 y la de Yellow Horn
+C 0x6F79 ix, una lista: que, a donde, cuanto y de donde
+C 0x6F7E a, cuantas
+C 0x6F81 los textos
+C 0x6F84 hl, donde y que
+C 0x6F87 1 MAN
+C 0x6F8A cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x6F91 2 MEN
+L 0x6F94 escribe_cuantos
+C 0x6F94 hl, donde y que
+C 0x6F97 el record
+C 0x6F9A el record, lo que pasa de 50000
+C 0x6FA0 el record
+C 0x6FA6 los puntos, en la copia
+L 0x6FAF vuelta_de_la_portada
+C 0x6FAF las vueltas que ha dado la musica
+C 0x6FB2 aun no ha dado la vuelta
+C 0x6FB3 la musica no ha acabado
+C 0x6FB5 silencio
+C 0x6FB9 los ocho sprites de los de arriba
+C 0x6FBF DEMO
+C 0x6FC2 hl, donde y que
+C 0x6FC5 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x6FC8 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x6FCA cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x6FCC que escena de la demostracion toca
+C 0x6FD0 cuatro escenas
+C 0x6FD2 que escena de la demostracion toca
+C 0x6FD8 cuales
+C 0x6FDB el que toca
+C 0x6FDD a, cual
+C 0x6FE6 con los ajustes de fabrica
+C 0x6FEC hl, cual
+C 0x6FF2 los dos, listos
+C 0x6FF4 lo listo que es el ordenador, de 0 a 3
+C 0x6FF7 un combate
+C 0x6FFE cuantas personas juegan: 0, ninguna; 1 o 2
+L 0x7004 mueve_el_brillo
+C 0x7004 por donde va el brillo del rotulo
+C 0x7008 veinticuatro pasos
+C 0x700C a cero
+L 0x700E pinta_la_portada
+C 0x700E por donde va el brillo del rotulo
+C 0x701A un hueco grande de trabajo
+C 0x7023 en las letras
+C 0x702F una espera
+C 0x7032 hl, cuanto
+C 0x7037 las flechas
+C 0x703F o la palanca
+L 0x7042 uno_o_dos
+C 0x7042 cuantas personas juegan: 0, ninguna; 1 o 2
+C 0x7045 a la derecha
+C 0x7049 dos
+C 0x704E hl, donde y que
+L 0x7053 a_la_izquierda_3
+C 0x7053 a la izquierda
+C 0x7057 uno
+C 0x705C hl, donde y que
+L 0x705F mira_las_teclas
+C 0x7061 a, cual
+C 0x7064 F4: a jugar
+L 0x706E mira_ESC
+C 0x706E ESC
+C 0x7072 los ajustes
+L 0x7078 mira_el_boton
+C 0x7078 cualquiera
+L 0x7081 a_jugar
+C 0x7082 los ocho sprites de los de arriba
+L 0x7086 algun_boton
+C 0x7087 los cinco
+L 0x7089 un_boton
+C 0x708A a, cual
+L 0x7096 mirados
+B 0x7098 ===== LOS AJUSTES =====
+L 0x7098 ajustes SET PARAMETERS
+C 0x709E el azul: la columna
+C 0x70A2 los dos, arriba
+C 0x70A6 su linea
+C 0x70AA a donde apunta; los bits 6 y 7, si anda
+C 0x70AE cada uno a su lado
+C 0x70B2 el rojo: su linea
+C 0x70B6 el rojo: a donde apunta; los bits 6 y 7, si anda
+C 0x70BA los cursores, en RETURN
+C 0x70BC en que linea esta el cursor del azul
+C 0x70BF en que linea esta el cursor del rojo
+C 0x70C2 lo que falta para leer las palancas
+C 0x70C5 que se lean ya las palancas
+C 0x70C7 los ajustes del azul: salto, paso, rayo, patada y tres colores
+C 0x70CB los dos
+L 0x70CD colores_de_uno
+C 0x70CD el color de la otra
+C 0x70D0 los bits altos, abajo
+C 0x70D4 el color de una parte
+C 0x70D7 sus dos colores
+C 0x70DA el color del fusil
+C 0x70DD el color de su fusil
+C 0x70E0 32 bytes cada uno
+C 0x70E3 la siguiente
+C 0x70EE la pantalla, apagada
+C 0x70F7 ix, una lista: que, a donde, cuanto y de donde
+C 0x70FA los nombres
+C 0x70FD hl, donde y que
+C 0x7100 un hueco para montar los ajustes
+C 0x7103 dieciseis cuadros de color
+L 0x7105 un_cuadro
+C 0x710B 8 bytes
+C 0x7112 los dieciseis colores
+L 0x7114 un_color
+C 0x7114 ocho lineas
+L 0x7116 una_linea
+C 0x711E un hueco para montar los ajustes
+C 0x712A un hueco para montar los ajustes
+C 0x7136 los ajustes del azul: salto, paso, rayo, patada y tres colores
+C 0x713C el salto
+C 0x7142 el salto
+C 0x7147 el salto del rojo
+C 0x714A y el del rojo
+C 0x7151 el salto
+C 0x7159 el paso
+C 0x715E el salto del rojo
+C 0x7161 y el del rojo
+C 0x7168 el salto
+C 0x716E el rayo
+C 0x7173 el salto del rojo
+C 0x7176 y el del rojo
+C 0x717D el salto
+C 0x7183 la patada
+C 0x7188 el salto del rojo
+C 0x718B y la del rojo
+C 0x7192 el salto
+C 0x7198 un color
+C 0x719D el salto del rojo
+C 0x71A0 y el del rojo
+C 0x71A7 el salto
+C 0x71AD el otro
+C 0x71B2 el salto del rojo
+C 0x71B5 y el del rojo
+C 0x71BC el salto
+C 0x71C2 el del fusil
+C 0x71C7 el salto del rojo
+C 0x71CA y el del rojo
+C 0x71CD si las escenas vienen de la cinta
+C 0x71D0 las del cartucho
+C 0x71D3 (TAPE)
+L 0x71DF enciende_la_pantalla
+C 0x71E1 la pantalla, encendida
+C 0x71E7 si los sprites no deben mandarse
+C 0x71EA por donde va el brillo del rotulo
+L 0x71ED vuelta_de_los_ajustes
+C 0x71ED los sprites, conforme se preparan
+C 0x71F0 donde va el sprite siguiente
+C 0x71F3 los dos
+C 0x71F6 lo que falta para leer las palancas
+C 0x71F9 lo que falta para leer las palancas
+C 0x71FC cada cuatro vueltas
+C 0x71FE los cursores
+C 0x7203 lo que cambia el azul
+C 0x7208 y el rojo
+L 0x720B brillo_y_cursores
+C 0x720B las dos flechas
+C 0x720E por donde va el brillo del rotulo
+C 0x7212 veinticuatro pasos
+C 0x7216 a cero
+L 0x7218 mira_las_teclas_2
+C 0x7218 por donde va el brillo del rotulo
+C 0x7224 un hueco para montar los ajustes
+C 0x722D el brillo del rotulo
+C 0x723B a, cual
+C 0x723E SELECT
+C 0x7244 a, cual
+C 0x7247 con la B
+C 0x724B si el azul es una bola
+C 0x724E el azul, una bola o no
+C 0x7250 si el azul es una bola
+C 0x7256 si el rojo es una bola
+C 0x7259 y de cada dos veces, el rojo
+C 0x725B si el rojo es una bola
+L 0x725E hasta_que_suelte
+C 0x7260 a, cual
+L 0x7267 mira_BS_y_SELECT
+C 0x7269 a, cual
+C 0x726C las dos, y ninguna mas
+C 0x7270 SCENE
+L 0x727C elige_la_escena
+C 0x727E a, cual
+C 0x7281 una mas
+C 0x7283 INS
+C 0x7287 una menos
+C 0x7289 DEL
+L 0x728F cambia_la_escena
+C 0x728F en que escena se empieza
+C 0x7293 son sesenta y cuatro
+C 0x7297 no pasa de ahi
+L 0x7298 escribe_la_escena
+C 0x7298 en que escena se empieza
+C 0x72A5 una espera
+C 0x72A8 hl, cuanto
+C 0x72AD a, cual
+C 0x72B0 mientras no las suelte
+C 0x72B7 ocho lineas: un caracter
+C 0x72BC a, con que
+C 0x72C0 si las escenas vienen de la cinta
+L 0x72C5 mira_la_palabra
+C 0x72C5 seis filas del teclado
+C 0x72C7 en cada una, la tecla que toca
+L 0x72CA mira_una_fila
+C 0x72CB a, cual
+C 0x72CE esa, y ninguna mas
+C 0x72D6 (TAPE)
+C 0x72E2 las escenas, de la cinta
+C 0x72E4 si las escenas vienen de la cinta
+L 0x72E9 mira_F1
+C 0x72EC a, cual
+C 0x72EF F1: del cartucho
+C 0x72F4 si las escenas vienen de la cinta
+C 0x72FD a, con que
+L 0x7300 mira_RETURN
+C 0x7300 una espera
+C 0x7303 hl, cuanto
+C 0x7308 a, cual
+C 0x730B RETURN
+C 0x730F en que linea esta el cursor del azul
+C 0x7313 en que linea esta el cursor del rojo
+C 0x7317 los dos cursores, en RETURN
+C 0x731C y el boton
+L 0x7322 deja_los_ajustes
+C 0x7322 FFh: si
+C 0x7324 si los sprites no deben mandarse
+L 0x7328 pinta_una_barra a, de quien; b, cuanto; hl, donde
+C 0x732B lo guarda en los de repuesto
+C 0x732D y lo recupera
+C 0x732E lleno, en azul
+C 0x7333 once casillas a la derecha
+C 0x7336 lleno, en rojo
+L 0x7339 lleno_o_vacio
+C 0x7339 y lo recupera
+C 0x733D vacio
+L 0x733F pon_la_casilla
+C 0x733F hasta donde llega
+L 0x734B pinta_un_color a, de quien; b, cual; hl, donde
+C 0x7356 el numero
+C 0x735B sus cuadros empiezan en el 70h
+C 0x735D el cuadro de ese color
+L 0x7364 color_del_rojo
+C 0x7364 diez casillas a la derecha
+C 0x7368 el cuadro de ese color
+C 0x7370 al otro lado del nombre
+C 0x7376 el numero
+L 0x7379 color_pintado
+L 0x739B pinta_los_cursores
+C 0x73A0 los sprites de los disparos
+C 0x73A4 en que linea esta el cursor del azul
+C 0x73A7 por 2
+C 0x73AB el del azul
+C 0x73AE el que toca
+C 0x73B1 la linea del sprite 1
+C 0x73B5 la columna del sprite 1
+C 0x73B8 una flecha
+C 0x73BC el color del sprite 1
+C 0x73C5 en que linea esta el cursor del rojo
+C 0x73C8 por 2
+C 0x73CC el del rojo
+C 0x73CF el que toca
+C 0x73D2 la linea del sprite 1
+C 0x73D6 la columna del sprite 1
+C 0x73D9 la otra
+C 0x73DD el color del sprite 1
+L 0x7407 mueve_los_cursores
+C 0x740C las flechas
+C 0x7414 o la primera palanca
+L 0x7417 cursor_del_azul
+C 0x7417 en que linea esta el cursor del azul
+C 0x741A en que linea esta el cursor del azul
+C 0x741C arriba
+C 0x7421 abajo
+L 0x7426 apunta_el_del_azul
+C 0x7427 ocho lineas
+L 0x742C cursor_del_rojo
+C 0x742E la segunda palanca
+C 0x7431 en que linea esta el cursor del rojo
+C 0x7434 en que linea esta el cursor del rojo
+C 0x7436 arriba
+C 0x743B abajo
+L 0x7440 apunta_el_del_rojo
+C 0x7441 ocho lineas
+L 0x7446 cursores_movidos
+L 0x744A cambia_un_ajuste a, de quien
+C 0x7453 la segunda palanca
+C 0x7458 el rojo: la columna
+C 0x745C los ajustes del rojo: salto, paso, rayo, patada y tres colores
+C 0x745F en que linea esta el cursor del rojo
+C 0x7469 las flechas
+C 0x7471 o la primera palanca
+L 0x7474 el_azul
+C 0x7476 el azul: la columna
+C 0x747A los ajustes del azul: salto, paso, rayo, patada y tres colores
+C 0x747D en que linea esta el cursor del azul
+L 0x7480 mas_o_menos
+C 0x7480 lo guarda en los de repuesto
+C 0x7482 uno mas
+C 0x7484 a la derecha
+C 0x7488 uno menos
+C 0x748A a la izquierda
+L 0x748F el_salto
+C 0x748F y lo recupera
+C 0x7495 cinco
+C 0x749B su linea
+L 0x74A4 el_paso
+C 0x74AA cinco
+C 0x74B0 su linea
+L 0x74B9 el_rayo
+C 0x74BF tres
+C 0x74C5 su linea
+L 0x74CE la_patada
+C 0x74D4 tres
+C 0x74DA su linea
+L 0x74E3 un_color_del_cuerpo
+C 0x74E9 dieciseis
+C 0x74ED sus dos colores
+C 0x74F2 en la mitad de abajo
+C 0x74F3 sus dos colores
+C 0x74F6 su linea
+C 0x74FA a, de quien; b, cual; hl, donde
+L 0x74FF el_otro_color
+C 0x7505 dieciseis
+C 0x7509 sus dos colores
+C 0x7510 los bits altos, abajo
+C 0x7514 en la mitad de arriba
+C 0x7515 sus dos colores
+C 0x7518 su linea
+C 0x751C a, de quien; b, cual; hl, donde
+L 0x7521 el_color_del_fusil
+C 0x7527 dieciseis
+C 0x752A el color de su fusil
+C 0x752E su linea
+C 0x7532 a, de quien; b, cual; hl, donde
+L 0x7535 ajuste_cambiado
+L 0x753B mueve_la_barra
+C 0x7541 borra la de antes
+C 0x7549 y pinta la nueva
+B 0x754D ===== ENTRAR Y SALIR DE LA ESCENA =====
+L 0x754D saca_la_escena
+C 0x7550 el sonido
+C 0x7553 hl, cual
+C 0x7556 los sprites, conforme se preparan
+C 0x7559 donde va el sprite siguiente
+C 0x755D cuantos destellos van en este cuadro
+C 0x7563 los sprites, fuera
+C 0x7568 a, con que
+C 0x756B por la izquierda las filas pares
+C 0x756E y por la derecha las impares
+C 0x7571 treinta y dos pasos
+L 0x7573 borra_una_columna
+C 0x7575 diez parejas de filas
+L 0x7577 borra_una_pareja
+C 0x7583 dos filas mas abajo
+C 0x758C una espera
+C 0x758F hl, cuanto
+L 0x759D mete_la_escena
+C 0x75A0 el sonido
+C 0x75A3 hl, cual
+C 0x75A6 por la izquierda las filas pares
+C 0x75A9 y por la derecha las impares
+C 0x75AC el campo, casilla a casilla
+C 0x75B0 el campo, casilla a casilla
+C 0x75B4 treinta y dos pasos
+L 0x75B6 pon_una_columna
+C 0x75BC diez parejas de filas
+L 0x75BE pon_una_pareja
+C 0x75BF una casilla de la izquierda
+C 0x75C6 una casilla de la derecha
+C 0x75CC dos filas mas abajo
+C 0x75D4 la siguiente
+C 0x75D9 una espera
+C 0x75DC hl, cuanto

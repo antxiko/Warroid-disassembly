@@ -1,0 +1,19 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4012   # INIT
+0x4088   # salto suelto
+0x4358   # multiplicar (nadie la llama)
+0x439C   # sitio de un punto
+0x43E6   # numero al azar hasta c
+0x49BE   # la interrupcion (gancho FD9F)
+0x4B48   # manda los sprites
+0x4B55   # cambia un sprite
+0x5A5A   # el salto jr z,$+65 de 5A19
+0x5E3A   # la musica, desde la interrupcion
+0x6907   # saltos a la BIOS
+0x690A   # saltos a la BIOS
+0x690D   # saltos a la BIOS
+0x691C   # saltos a la BIOS
+0x691F   # saltos a la BIOS
+0x6922   # saltos a la BIOS
+0x6936   # lee el video
+0x69B3   # lee la palanca
